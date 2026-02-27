@@ -1,0 +1,31 @@
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.log
+*.aux
+*.out
+
+# Large intermediate files (keep source and output)
+# sections/*.txt  # Uncomment if you don't want to track source splits

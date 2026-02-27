@@ -1,0 +1,1407 @@
+Introduction to the Third Edition
+Richard Swedberg and Mark Granovetter
+
+
+    ince the ﬁrst edition of this reader appeared          research. This empirical economics attempts to
+S   in 1992, the attempt to open up the analysis
+of economic life to a genuinely social perspec-
+                                                           map out various economic institutions around
+                                                           the world as well as noneconomic institutions
+tive has continued unabated. In sociology, what            that inﬂuence these, such as legal systems, re-
+was initially called “new economic sociology”              ligious beliefs, and ethnicity (e.g., Alesina and
+has forged ahead, and economic sociology is                La Ferrara 2005; Barro and McCleary 2007;
+today a vibrant and well-established ﬁeld. In              La Porta et al. 1998, 1999, 2008). Some exper-
+2001 a section for economic sociology was cre-             imental economists draw on so-called ﬁeld
+ated in the American Sociological Association              experiments, and behavioral economists are
+(see www2.asanet.org/sectionecon/history.html).            typically interested in real-life data (e.g., Har-
+It attracted the requisite number of members in            rison and List 2004). There is also a trend
+a very short time, and in 2010 numbers around              among the most prestigious economic journals
+eight hundred. An increasing number of new                 to have fewer purely theoretical articles and
+articles and monographs appear every year.                 more articles that present new data sets (Ha-
+    Also, economists have become more inter-               mermesh 2008, p. 408). Graduate students in
+ested in explaining the social dimensions of               economics also appear more concerned with
+economic life. Getting the Nobel Prize indi-               learning how to do empirical work (Colander
+cates major achievements, and during the past              2005, 2007).
+twenty years or so, a number of these have been                The recent ﬁnancial crisis may also serve
+awarded to economists and other social scien-              as a wake-up call for a more empirical type of
+tists who have addressed social topics or topics           economics. According to Barry Eichengreen
+in economics that until then had been viewed               (2010), “the Great Credit Crisis has cast into
+in a nonsocial manner: R. H. Coase (1991; the              doubt much of what we thought we knew
+firm, the legal system), Gary Becker (1992;                about economics.” He notes that the late twen-
+the household, noneconomic behavior in gen-                tieth century was “the heyday of deductive eco-
+eral), George Akerlof (2001; market failures               nomics” and argues that
+from asymmetric information, honesty, gift ex-
+change in markets), Daniel Kahneman (2002;                   the twenty-ﬁrst century will be the age of in-
+decision-making under uncertainty, psychol-                  ductive economics, when empiricists hold sway
+ogy), Thomas Schelling (2005; cooperation,                   and advice is grounded in concrete observation
+game theory), Elinor Ostrom (2009; gover-                    of markets and their inhabitants. Work in eco-
+nance of the commons), and Oliver Williamson                 nomics, including the abstract model building
+(2009; transaction costs and the ﬁrm).                       in which theorists engage, will be guided more
+    Another development in modern economics                  powerfully by this real-world observation. It is
+that moves it closer to a social perspective as              about time.
+well as to sociology is the emerging trend
+among economists to supplement their theo-                    But even if economists are moving in a more
+retical arguments with more intensive empirical            social direction, they still have a long way
+
+
+                                                    xiii
+xiv      Introduction to the Third Edition
+to travel. The main reason for this is simple                 A BRIEF HISTORY OF
+enough, namely that mainstream economics                     ECONOMIC SOCIOLOGY
+during the twentieth century deliberately stayed    At the publication of Adam Smith’s Wealth of
+away from analyzing institutions and social         Nations (1776), there was not yet any sharp
+interaction in the economy. During this period      separation between economic topics and social
+economists with an open interest in the social      topics (for a history of economic sociology, see
+dimension of economic life were dismissed as        Swedberg 1987; and for a shorter version Swed-
+“institutionalists” and not considered real         berg 2003, pp. 1–52). Instead there was an easy
+economists.                                         mingling of the two that continued in the nine-
+   There is also the fact that today’s economists   teenth century, especially in Germany, where
+are primarily trying to develop a social theory     the local version of this institutional type of
+of their own and to ﬁt this into the type of        economics became known as the Historical
+theory that they had built up in an explicitly      School. In England, on the other hand, David
+anti-social direction during the twentieth cen-     Ricardo and a few other economists soon pop-
+tury. Schumpeter (1954, p. 26) once quipped         ularized a much more abstract analysis, and by
+that if economists did not take sociology seri-     the mid-1800s the concept of homo econom-
+ously, they would end up developing their own       icus had been worked out (e.g., Persky 1995).
+kind of “primitive sociology.” To the extent this   These two perspectives—the historical-social
+has occurred, it is furthered by the lack of in-    one in Germany and the abstract-deductive one
+terest of many economists in sociological re-       in England—had great diﬃculty in coexisting,
+search. Very few economists are trained in          and around the turn of the twentieth century
+sociology, are knowledgeable in its literature,     they clashed violently with each other. This
+or closely follow what is happening in the ﬁeld,    ﬁght started in Germany and Austria in the
+though fruitful interactions between economists     1880s (where it became known as the Metho-
+and sociologists are on the rise.                   denstreit or “the battle of the methods”) and
+   This is where economic sociology and this        soon spread to several other countries, including
+reader come into the picture. In this third edi-    England and the United States (e.g., Swedberg
+tion, we continue to present key contributions      1990b). The abstract-deductive approach ul-
+by sociologists to the analysis of economic life.   timately won decisively over the historically
+Some of the readings we have selected were in-      and socially oriented economists. During the
+cluded in the first two editions and continue       twentieth century, the latter’s claim even to be
+to be relevant, but we have also added new          known as “economists” was increasingly ques-
+material. Some of this consists of newly            tioned, and to a large extent they vanished into
+reprinted articles. We have also commissioned       a new academic category—that of the economic
+writings by authors exclusively for this reader,    historian—and for a time, the term “institu-
+to cover broad and important ﬁelds where no         tionalist” became little more than an insult in
+good single article existed that could give a       the discourse of mainstream economics.
+knowledgeable and critical overview. For the           Some of the historical economists were also
+second edition we commissioned two articles;        attracted to sociology. The reason for this was
+this time we have commissioned an additional        simple: sociology clearly had more of an aﬃnity
+three: one on banking and finance by Bruce          with the Historical School in economics than
+Carruthers, one on the varieties of capitalism      with the abstract-deductive approach of scholars
+by Wolfgang Streeck, and one on the transition      like Ricardo and Menger. Indeed, the very ﬁrst
+from state socialism by Andrew Walder. We           sociologist (or at least the person who coined
+have also updated the guide to further reading      the term “sociology”)—Auguste Comte—had
+for each article.                                   already in the 1830s criticized the economists
+                                                       Introduction to the Third Edition               xv
+
+for being far too abstract and nonempirical.          as an economic sociologist, see Swedberg 1998;
+Some of these ideas made an impact on John            for a selection of Weber’s writings in economic
+Stuart Mill, a friend of Comte’s, who thereby         sociology, see Weber 1999). He, for example,
+became the ﬁrst economist to be inﬂuenced by          wrote a thesis on medieval trading corporations
+a sociologist (Arrow 1998, p. 40).                    and a major work on the social structure of agri-
+    Comte’s critique was revived around the turn      culture in ancient civilizations (Weber [1909]
+of the twentieth century, by economists as well       1976a, [1889] 2003). In his capacity as an
+as by sociologists, as part of “the battle of the     economist, Weber ([1909] 1976b, [1894–
+methods.” Of the sociologists’, Emile Durk-           1896] 2000, [1908–1909] 1988) also wrote on
+heim’s program for economic sociology was             industrial relations and stock exchanges; and
+closely related to Comte’s position. The other        he took part in an important discussion on
+founder of economic sociology, Max Weber,             whether economic theory is applicable not only
+was not at all hostile to the economists, as          to industrial societies but also to preindustrial
+Durkheim had been. Indeed, Weber had                  societies (see Borchardt 2002).
+worked as a professor of economics during the             Weber’s three most important works in eco-
+ﬁrst part of his academic career and always iden-     nomic sociology are Economy and Society ([1922]
+tiﬁed himself publicly as an economist. Still,        1978), Collected Essays in the Sociology of Religion
+Weber’s ideas on economic sociology were              (1920–1921), and General Economic History
+much closer to those of Durkheim and the His-         ([1923] 1981). ([1920] 1951, [1921] 1952,
+torical School than to theoretical economics.         [1921] 1958, [1922] 1978, [1923] 1981). The
+    Durkheim often discussed economic topics.         ﬁrst is an exceptionally rich work that, among
+He wrote, for example, his major thesis on the        other things, contains an important chapter (of
+division of labor in society ([1893] 1984), and       150 pages!) where Weber presents his theoret-
+it contains—like Rules of Sociological Method         ical program for economic sociology. This is
+([1895] 1964) and some other of his writings—         the famous Chapter 2, “Sociological Categories
+a very sharp criticism of the economists’ ten-        of Economic Action” (for a presentation and
+dency to radically isolate their topic from           discussion, see Chapter 4 of this reader). Weber’s
+everything “social.” Durkheim ([1888] 1978,           second great contribution to economic sociol-
+pp. 49–50) argues that a human being is never         ogy is to be found in a multivolume work titled
+isolated, as in the peculiar ﬁction of a homo eco-    Collected Essays in the Sociology of Religion and
+nomicus: “he is of a time, of a country; he has       can be described as a complement to The Pro-
+a family, a city, a fatherland, a religious and po-   testant Ethic and the Spirit of Capitalism (which
+litical faith; and all these factors and many oth-    Weber included in this collection, in a revised
+ers merge and combine in a thousand ways.”            version). Of particular interest in this study is
+Durkheim ([1898–1900] 1983) also gave fas-            Weber’s analysis of what he calls the “economic
+cinating lectures on how the respect for prop-        ethic” and how this ethic has either helped or
+erty has emerged throughout the course of             hindered the evolution of modern, rational cap-
+Western history. And in each issue of the jour-       italism in areas outside of the West. Weber’s
+nal he had started, l’Année Sociologique, he saw      third major contribution to economic sociology
+to it that a section on “sociologie économique”       can be found in a book that has been translated
+was included (for an account of Durkheimian           into English as General Economic History ([1923]
+economic sociology, see Steiner forthcoming).         1981; 2006). This work is actually derived from
+    But economics never fascinated Durkheim           students’ notes on a course in economic history
+to the same extent as morality, religion, and ed-     that Weber gave in 1919–1920. The students
+ucation, whereas it was one of Weber’s major          had complained that his lectures on sociological
+professional interests (for a discussion of Weber     theory (based on Chapter 1 in Economy and
+xvi      Introduction to the Third Edition
+Society) and on economic sociology (based on             Up until now in our discussion of eco-
+Chapter 2 in Economy and Society) were much          nomic sociology, we have mentioned only Eu-
+too abstract and diﬃcult to grasp. When Weber        ropean sociologists. But some early American
+heard this, he decided to add some “ﬂesh and         sociologists—we especially think of C. H. Coo-
+blood” to his theoretical outline, and the result    ley (who received his doctorate in economics)—
+was a more historically oriented lecture series.     did excellent work in economic sociology (see,
+    A special place, not only in general sociology   e.g., Cooley [1894] 1930, [1918] 1966). Still,
+but also in economic sociology, is held by Georg     American sociologists also came to see them-
+Simmel, who was a friend of Weber and also           selves as dealing only with “social” problems,
+knew Durkheim. The Philosophy of Money               which by deﬁnition were different from “eco-
+([1907] 1990) is generally considered to be his      nomic” problems. This development was due
+foremost contribution to economic sociology,         in part to the sharp division of labor recom-
+though the truly sociological part of this work,     mended by Talcott Parsons in the 1930s. Par-
+as opposed to its philosophical-cultural part, is    sons, whose earliest academic positions had
+relatively small (see especially Simmel [1907]       been in departments of economics (at Amherst
+1990, pp. 170–190; for a commentary, see, e.g.,      and Harvard), came to see sociology as focusing
+Frisby 1990, Poggi 1993). Nonetheless, Simmel        exclusively on the values or “ends” in “means-
+excels in subtlety throughout the book in his        ends” chains, with economics assigned the task
+analyses of the role of trust or small change in     of analyzing the most eﬃcient ways to achieve
+the economy, what distinguishes a miser from         ends taken as given (see Granovetter 1990 for
+a spendthrift, and the like. Of Simmel’s other       a more detailed account). In the 1950s, Parsons,
+essays that are of interest to economic sociology,   with his student Neil Smelser, later partially re-
+especially the one on competition is recom-          versed this view, making an effort to expand
+mended (Simmel [1908] 1955).                         sociology and take on some economic prob-
+    But despite all the interesting analyses by      lems. Their programmatic work was Economy
+Durkheim, Weber, and Simmel, as the twentieth        and Society (1956).
+century advanced, sociologists increasingly shied        By this time, scholars in other social sciences
+away from economic topics, which they per-           also felt that mainstream economics had gone
+ceived to be in the domain of professional econ-     too far in isolating itself. In 1956, for example,
+omists. Still, some of the students of Weber and     a few young Harvard economists (spurred on
+Durkheim continued to produce studies in eco-        by a young sociologist, Francis X. Sutton) pub-
+nomic sociology. Some of these have lost their       lished The American Business Creed (Sutton et
+intellectual luster today, but others are still as   al. 1956). In the 1950s Karl Polanyi also ener-
+fresh as the day they were written. This is espe-    gized some of his anthropological colleagues
+cially true for Marcel Mauss’s famous study The      into taking on those anthropologists who felt
+Gift ([1925] 1969) and Joseph Schumpeter’s           that economic theory was applicable not only
+writings in economic sociology. As to Schum-         to industrial societies but also to preindustrial
+peter, who knew Weber personally, we especially      societies. Polanyi was by this point in time al-
+recommend his essays on imperialism and the          ready well-known for a high-spirited attack on
+tax state as well as his true masterpiece, Capi-     market society in The Great Transformation
+talism, Socialism and Democracy ([1942] 1975,        (1944). It was, however, another book by
+[1918] 1990, [1919] 1990). Schumpeter’s most         Polanyi and his coeditors that would become
+important contribution to economics—his              important to economic anthropology: Trade
+theory of entrepreneurship—also has a socio-         and Market in the Early Empires (1957). This
+logical side (e.g., Knudsen and Swedberg 2010,       work actually became the opening shot in a long
+and the comment on this by Granovetter).             and hard battle between the so-called formalists
+                                                      Introduction to the Third Edition            xvii
+
+and substantivists in economic anthropology.         economic sociology focused much of its atten-
+This battle still ﬂares up now and then, even if     tion on what was at the borderlines of the econ-
+the intense hostility of the 1960s is largely gone   omy, such as the intersection of the economy
+(see, e.g., Orlove 1986; for the state of modern     and the religious sphere (see Granovetter 1990).
+economic anthropology, see Carrier 2005).                The “new economic sociology” has now
+    The most recent revival of economic soci-        been in existence for a few decades and stimu-
+ology started in the early 1980s. What exactly       lated a huge number of articles and books. For
+set it off is not clear, although the attempts by    a sample of what has been accomplished during
+a few economists, especially Gary Becker, to         the initial twenty-plus years, the reader may
+break down the old division of labor between         consult the two editions of The Handbook of
+economics and sociology may well have had            Economic Sociology (Smelser and Swedberg
+something to do with it. In any case, at that        1994, 2005). In all brevity, one can say that the
+time several sociologists, including Harrison        new economic sociology started out by drawing
+White (1981), Arthur Stinchcombe (1983),             on social network ideas, organization theory,
+and James Coleman (1984), began to do work           and the sociology of culture, and that its two
+in economic sociology, and in 1985 Mark Gra-         main theoretical concepts were “embeddedness”
+novetter published an article that was to be-        and “the social construction of economic insti-
+come the manifesto of the “new economic              tutions” (e.g., Swedberg 1997). During the past
+sociology,” “Economic Action and Social Struc-       decade or so it has also started to generate new
+ture: The Problem of Embeddedness” (this             topics of its own, such as business groups, ﬁ-
+reader, Chapter 2). Granovetter’s article grew       nance, and law (e.g., Swedberg 2004).
+out of a conviction that the weakest point in            Since practically all the studies we will cite
+the economists’ analysis is the neglect of social    have been done by American sociologists, we
+structure, and the reduction to more or less iso-    should point out that European sociologists
+lated individuals. To remedy this, Granovetter       also have made a number of important contri-
+argued that sociologists, in their analyses,         butions to economic sociology since the 1980s.
+should attempt to “embed” economic actions           Several of the major sociologists in Europe, such
+in social structure, conceived as ongoing inter-     as Niklas Luhmann (1927–1998), Pierre Bour-
+personal networks.                                   dieu (1930–2002), and Luc Boltanski, have
+    Granovetter’s article inspired many sociolo-     often written on economic topics. Luhmann,
+gists to become interested in economic sociology     for example, tried to introduce a systems per-
+and to revive the concept of “embeddedness”          spective into the analysis of the economy; Bour-
+earlier stressed by Karl Polanyi. In a 1985          dieu wrote, among other things, an important
+American Sociological Association annual meet-       programmatic essay on “the economic ﬁeld”;
+ings presentation, Granovetter also highlighted      and Boltanski has developed a theory about the
+important differences between the kind of eco-       role that “justiﬁcation” (or references to values)
+nomic sociology that was now emerging (which         plays in capitalist ideology (e.g., Luhmann
+he termed the “new economic sociology”) and          [1970] 1982, 1988; Bourdieu 2005a, 2005b;
+the kind of economic sociology that had ex-          Boltanski and Thévenot 2006, Boltanski and
+isted before, especially in the United States in     Chiapello 2005). There also exists a younger
+the 1950s (“old economic sociology”). He pro-        generation of European economic sociologists
+posed that the new version was more sharply          that has produced many interesting studies—
+critical of neoclassical economics, where the        on markets, inheritance, economists, and much
+older was respectful; and it was interested in       more (e.g., Aspers 2010; Beckert 2007; Callon
+bread-and-butter economic issues, such as the        1998b; Knorr Cetina and Bruegger 2002;
+market and price formation, whereas the older        Lebaron 2000; MacKenzie 2006; Preda 2009).
+xviii    Introduction to the Third Edition
+A systematic comparison of American to French           generally, as well as the ability of leading eco-
+economic sociology can be found in Granovet-            nomic actors to exert political power that
+ter (2008).1                                            shaped legislation enabling some corporate
+    For news about developments in economic             forms and discouraging others (e.g., Fligstein
+sociology in Europe, the reader may want to             1985, 1990; Roy 1997). The role that share-
+consult Economic Sociology: European Electronic         holder value has come to play during the past
+Newsletter (1999–).This newsletter is published         few decades also has been analyzed (Fligstein
+by the Max Planck Institute for the Study of            2001; Dobbin and Zorn 2005; Fligstein and
+Societies in Cologne, Germany, which has be-            Shin 2007). Economists have been criticized
+come an important center for economic soci-             for focusing too much on the single ﬁrm, even
+ology in Europe (see www.mpifg.de/index                 though ﬁrms may be part of an organizational
+_en.asp).2 Handbooks in economic sociology              ﬁeld, have ties to other ﬁrms because of their
+have been published in French by Philippe               need for resources, and be part of so-called
+Steiner and François Vatin (2009), and in Ger-          business groups (e.g., Burt 1983; DiMaggio
+man by Jens Beckert and Christoph Deutsch-              1986; Granovetter 2005). The role that gender
+mann (2009). Beckert has also edited the useful         plays in the organizational world has also been
+International Encyclopedia of Economic Sociology        a focus (e.g., Kanter 1977; Biggart 1989; En-
+(2006) together with Milan Zaﬁrovski.                   gland and Folbre 2005).
+    In the United States, it is clear that the social       In many of the works in the new economic
+networks perspective that Harrison White                sociology that appeared in the 1980s, the em-
+helped to develop at Harvard University from            phasis on social networks came at the expense
+the 1960s has been very important. Mark Gra-            of a proper account of culture in the economy,
+novetter’s Getting a Job ([1974] 1995) came out         to some extent in reaction against Talcott Par-
+of this tradition, as did some interesting studies      sons’s cumbersome and abstract type of analysis
+by Robert Eccles and Michael Schwartz on                (see Granovetter 2008). That this constituted
+banking, industry, and board of directors in-           a weakness in new economic sociology was
+terlocks more generally (Mintz and Schwartz             quickly pointed out by Sharon Zukin and Paul
+1985; Eccles and Crane 1988). Networks have             DiMaggio (1990) and Viviana Zelizer (1988).
+also been used to study competition, consump-           Krippner (2001) argued that the emphasis on
+tion, the diffusion of practices between ﬁrms,          social networks in Granovetter’s 1985 contri-
+the transition from socialism to capitalism, and        bution was so one-sided that it set economic
+a host of other topics (e.g., Davis 1991; Burt          sociology on the wrong course, excluding not
+1992; Nohria and Eccles 1992; Stark 1996;               only cultural factors but also longer-term and
+DiMaggio and Louch 1998; Rauch and Casella              more macrolevel institutional inﬂuences and
+2000; White 2002). The attempts to further              structures of power. Granovetter responded to
+develop the concept of embeddedness have also           this critique by noting that his article was meant
+often made use of network theory (e.g., Uzzi            to correct the earlier neglect of social networks
+in this reader, Chapter 12).                            as a critical proximate cause of economic action
+    By drawing on organization theory, contem-          and structures, but not to give networks causal
+porary economic sociologists have been able to          privilege in relation to more micro- or macro-
+make a number of further contributions. For             factors, nor to establish an overarching agenda
+example, Alfred Chandler’s theory of the emer-          for economic sociology. See the exchange be-
+gence of the huge corporation around the turn           tween them and others in Krippner et al.
+of the twentieth century has been criticized for        (2004), as well as Krippner and Alvarez’s review
+ignoring key social factors, such as the role of        (2007) of the way the idea of “embeddedness”
+the state and the institutional structure more          has affected economic sociology.
+                                                    Introduction to the Third Edition             xix
+
+    In line with the more ecumenical under-        and the general development has been from a
+standings of economic sociology in recent years,   focus on objects of wealth to one on action, con-
+Zelizer (1983, 1985, 1994, 2005, 2010) has         cerned with maximizing utility. This is also true
+produced several studies—of life insurance,        for competing deﬁnitions, such as economics
+money, and the economic value of children—         as “catallactics,” or the science of market ex-
+which illustrate the fruitfulness of introducing   changes, among the Austrians, or as the science
+a cultural perspective into economic sociology.    of “transactions,” as suggested by American in-
+Mitchel Abolaﬁa (1998), who has specialized        stitutionalist John Commons (Mises 1949;
+in ethnographic studies of ﬁnancial markets,       Commons 1934).
+has argued that markets can best be understood         In economic sociology, which is more than
+in cultural terms. That Verstehen and meaning      a century younger than economics, Durkheim
+structures more generally play a crucial role in   conceptualized economic phenomena in terms
+“the social construction of economic institu-      of his general theory of “social facts”; Simmel,
+tions” has long been realized by the advocates     in terms of “social forms”; and Weber, in terms
+of the embeddedness approach—even though           of “social action” and “social orders.” Despite
+it needs to be much further developed (Gra-        the different labels, all these deﬁnitions have
+novetter 1992; Swedberg 2006).                     the concept of social action in common, as
+                                                   Parsons pointed out in The Structure of Social
+          BASIC PRINCIPLES OF                      Action (1937), and it is also this element that
+         ECONOMIC SOCIOLOGY                        we will use here. We follow Weber’s ([1922]
+The central tradition in economic sociology is     1978, pp. 4 and 63–64) deﬁnition: social action
+rich and draws on many diverse sources, in-        is behavior that the actor invests with a meaning
+cluding classic writers such as Weber, Marx,       and that is also oriented to other actors; economic
+Durkheim, and Simmel. Still, there is a com-       social action constitutes a special case of social
+mon core of basic heuristic principles that to-    action, which is driven by a desire for utility.
+gether make up what may be called structural           Though economics and economic sociol-
+economic sociology (see in particular Granovet-    ogy both use economic action as a basic the-
+ter 2002; see also White 1992). We suggest that    oretical building block, there are important
+among these principles are the following:          theoretical differences. One is that economics op-
+                                                   erates with a ﬁctitious actor—homo economicus—
+  (1) Economic action is a form of social          while sociology takes real people in their
+      action;                                      interactions as the point of departure.3 This
+  (2) Economic action is socially situated or      means, among other things, that sociologists
+      embedded; and                                take the viewpoint of the actors and try to ﬁnd
+  (3) Economic institutions are social             out how they see things and, more generally,
+      constructions.                               what their “deﬁnition of the situation” is. Ele-
+                                                   ments of language, signs, and culture thus enter
+1. Economic Action as Social Action                importantly into the sociological analysis.
+There are several ways to deﬁne the economy,           One consequence is that economic sociology
+some popular in economics and others in so-        diverges from the instrumental-reductionist view
+ciology. Western economics was, for example,       that can be found in currently orthodox eco-
+originally known as “the analysis of wealth,”      nomics. Although interests are central to any
+then as “political economy,” and since the turn    explanation of economic activities, a purely
+of the twentieth century simply as “economics”     interest-driven model is unacceptably distorted.
+(e.g., Kirzner 1976). As history has progressed,   First, economic actions typically are not exclu-
+the deﬁnition has become increasingly abstract,    sively determined by self-interest. Trust, norms,
+xx       Introduction to the Third Edition
+and power inﬂuence economic actions and                that somehow economic action was different
+thereby offset pure self-interest in ways that an-     from all other types of human behavior and
+alysts must approach with an open mind. Sec-           therefore also could be understood apart from
+ond, no economic action takes place in abstract        them. The extent to which homo economicus
+space—there is always a broader social context,        was a cultural production was ignored (e.g.,
+which affects the actions of the individual and        Mauss [1925] 1969, Bourdieu 2005a).
+interferes with pure self-interest. How these              Economics has been helped by the assump-
+broader social structures inﬂuence individual          tion that economic action represents its own
+economic action is something the analyst will          closed world. But this perspective has been ex-
+have to determine for the speciﬁc case.                aggerated to an unhealthy extent, especially
+    How has economics come to its present,             during that part of the twentieth century when
+rather parochial position, that economic action        economics had minimal contact with the other
+is essentially maximizing, rational behavior           social sciences. Economic sociology emphasizes
+while everything else belongs to “noneconomic”         that the search for approval, status, sociability,
+action? This is diﬃcult to say, but it is clear that   and power cannot be separated from economic
+the answer is to be found far back in time. Ac-        action. Among the pioneers, Durkheim, for ex-
+cording to Adam Smith in The Wealth of Na-             ample, has especially stressed that purely eco-
+tions ([1776] 1976, p. 17), it was, for example,       nomic action fails to bind people together for
+obvious that people have a “propensity . . . to        more than a few moments and that most eco-
+truck, barter and exchange one thing for an-           nomic interactions are in reality part of long-
+other.” Smith presented this concept of eco-           lasting patterns. In The Division of Labor in
+nomic action as something given by human               Society (Durkheim [1893] 1984, p. 173), he
+nature. Social inﬂuences, on the other hand,           says that “even where society rests wholly upon
+were often seen as something that disturbed            the division of labour, it does not resolve itself
+economic action. In another famous passage in          into a myriad of atoms juxtaposed together, be-
+The Wealth of Nations, Smith thus says that            tween which only external and transitory con-
+“people of the same trade seldom meet together,        tact can be established.” Instead, “The members
+even for merriment and diversion, but the con-         are linked by ties that extend well beyond the
+versation ends in a conspiracy against the pub-        very brief moment when the act of exchange is
+lic, or in some contrivance to raise prices”           being accomplished.”
+(p. 144).                                                  Hungarian economic historian Karl Polanyi,
+    In The Passions and the Interests, Albert O.       in his famous 1944 book, The Great Transfor-
+Hirschman (1977) points out that the idea of           mation, and in his later work (1957) that became
+economic action as synonymous with rational            the inspiration for “substantivist” economic
+and sensible behavior is a recent historical prod-     anthropology, was also very critical of the idea
+uct in Western thought. “Trucking, bartering           that exchange could be equated with the econ-
+and exchanging” was seen as a destructive pas-         omy. Throughout history, he argued, resources
+sion in medieval Europe. With the coming of            have also been allocated through reciprocity
+capitalism, some thinkers supposed that indus-         and redistribution. Although it is the groups of
+triousness and commerce would ﬁrst counter-            kin or friends that usually play the central role
+balance and gradually replace the destructive          in reciprocity, and the state or some similar po-
+lust for power and glory of the feudal princes.        litical or communal authority in redistribution,
+Scholars including Montesquieu praised the             it is also true that reciprocity and redistribution
+civilizing effects of doux commerce. Though            are often part of economic relationships in gen-
+the process of industrialization was not at all        eral. Businessmen who interact with one an-
+“mild” (doux) in most societies, the idea stuck        other may develop patterns of reciprocity, and
+                                                       Introduction to the Third Edition              xxi
+
+the way that, say, wage increases are determined      power can take two forms: political power,
+in many workplaces have more elements of re-          which has an element of violence, and economic
+distribution than of market exchange. For Po-         power, which is related to the control of eco-
+lanyi, before capitalism in such a radical fashion    nomic resources. In Weber’s view, each society
+elevated economic values into the highest norm        (including its economy) is ultimately based on
+in human society, economic actions had been           violence as well as ultimately maintained
+properly “embedded” in political and religious        through violence. Apart from this, however, if
+activities, and through an anti-authoritarian         violence is used to acquire some material ben-
+socialism, economic actions could be properly         eﬁt, it constitutes a case of what Weber calls
+re-embedded.                                          “economically oriented action,” as compared to
+    Many of these and similar issues are also dis-    the case where peaceful means are used, which
+cussed by Max Weber in his most important             is referred to simply as “economic action.”
+theoretical text in economic sociology, “Socio-           Thus, the idea that economic action consti-
+logical Categories of Economic Action” ([1922]        tutes a form of social action clearly differs on a
+1978, Chapter 2). Contrary to standard eco-           number of crucial points from the concept of
+nomic theory, Weber suggests that emotions            economic action used in economic theory.
+are often part of economic action, for example,       This means that economic theory and eco-
+when someone does something out of loyalty            nomic sociology, to some extent, do not com-
+to another person. Like all norms, he argues,         pete in the same epistemological arena. But it
+economic norms are maintained through the             also means that economic sociology is more
+fear of disapproval from others, which is directly    broadly equipped to deal with many empirical
+tied to emotions. And the same is true for the        issues. The kind of analytical simplicity and
+legitimacy of institutions, that is, people’s sense   mathematical elegance that mainstream eco-
+that some institutional arrangement, including        nomics has reached may never be attained by
+economic arrangements, is appropriate. This           economic sociology. On the other hand, as long
+point is elaborated in later work by the social       as mainstream economics operates with as re-
+theorist Jon Elster (1989, who argues that so-        ductionist a concept of economic action as it
+cial norms “have a grip on the mind because of        does today, it will always have great diﬃculty
+the strong emotions they can trigger.”                in explaining what takes place in many real eco-
+    Weber also emphasizes the extremely impor-        nomic circumstances.
+tant role that traditional economic behavior has
+played throughout history, which ﬁnds no place        2. Economic Action as
+in economic theory.4 When traditions are tied         Socially Situated or Embedded
+to religious sanctions, it becomes practically        The way that methodological individualism is
+impossible to change things, according to Weber.      used in economics goes directly counter to the
+This happened, for example, in Hindu India,           sociological approach: it starts with the indi-
+while the West produced a form of religion—           vidual, and from his or her actions constructs
+ascetic Protestantism—that wanted to break            ﬁrms, social institutions, and other macrophe-
+with tradition and reshape society, including         nomena. This is deeply problematic to the so-
+the economy, through methodical and rational          ciologist for several reasons. First, the individual
+religious behavior. Traditional behavior, Weber       is never isolated but always in regular contact
+notes, is also very much present in today’s so-       with other individuals and groups. Second, the
+ciety, and most forms of economic action are          individual, as Alfred Schutz (1971) has put it,
+in fact partly traditional.                           is born into a pregiven social world, and this
+    According to Weber, economic action always        means that a complex social structure is already
+has an element of power to it. This element of        in existence when the individual appears and
+xxii     Introduction to the Third Edition
+has evolved through history. And third, social       relational substratum of people’s actual lives”
+facts, including social structures, cannot be ex-    (Padgett and Ansell 1993, p. 1310). The result
+plained by reference to individual motives or        of David Stark’s study of the privatization pro-
+preference orderings alone; it takes more to con-    cess in postsocialist Hungary points in a similar
+struct a social world than mere psychology.          direction (for a critical discussion, see also King,
+What remains of methodological individual-           Hanley, and Tóth 2002). Although one might
+ism, insofar as sociology is concerned, is then      think that the major ﬁrms of the country had
+this: only the individual can interpret what goes    gone from public to private ownership in the
+on in reality; groups and collective phenomena       early 1990s, as a result of the privatization pro-
+also come into being through the activities of       cess, reality turned out to be far more complex.
+individuals and their perception and deﬁnition       The current boundaries between public and
+of things.                                           private property were actually blurred, as were
+    Economic action, in short, is “embedded”         those among individual enterprises. Even the
+in ongoing networks of personal relationships        ideological justifications advanced by individ-
+rather than being carried out by atomized ac-        uals to justify the current form of property
+tors. By “network” we mean a regular set of con-     represented a curious blend of contradictory
+tacts or social connections among individuals        arguments.
+or groups. And action by a network member is             The concept of networks is especially useful
+embedded, since it is expressed in interaction       in the sociological analysis of the economy be-
+with other people. The network approach helps        cause it is very close to concrete, empirical re-
+avoid not only the conceptual trap of atomized       ality, and its use thereby prevents conceptual
+actors, but also theories that point to technol-     errors common in mainstream economic theory,
+ogy, the structure of ownership, or culture as       New Institutional Economics, and in some
+the one and only explanation of economic             abstract sociological analyses. In the New In-
+events. It does this by forcing the analyst to ac-   stitutional Economics, the emergence and
+count for each step in the causal process, which     maintenance of social institutions is typically
+invariably results in showing that one-factor        explained through their alleged eﬃciency. We
+theories are far too simplistic to account for re-   will argue that such propositions, popular be-
+ality. This way of proceeding makes it easier to     cause of their apparently parsimonious solution
+map out exactly what social mechanisms are in-       of otherwise intractable problems, appear in-
+volved (e.g., Hedström and Swedberg 1998).           creasingly inadequate as soon as one starts to
+    Among recent network studies that have           seriously map out the social structure involved.
+helped illuminate the great complexity of social         The term “embeddedness” was ﬁrst used sys-
+reality, we can cite two such different studies as   tematically by Karl Polanyi. But there are some
+that of Padgett and Ansell (1993) on the rise        serious limitations to his usage. The economy
+of the Medici in ﬁfteenth-century Florence, and      in preindustrial societies, he argued, did not
+that of David Stark (1996) on the transition         constitute a separate sphere of its own, as in
+from socialism to capitalism in Hungary in the       Western society, but was “embedded” in social,
+mid-1990s. The analysis of the Medici family         religious, and political institutions. This also
+shows that by mapping out the networks of            meant that such phenomena as trade, money,
+power, one gets a rather different picture from      and markets were necessarily informed by other
+the one that contemporaries had, as well as          motives than mere proﬁtmaking. Economic life
+many historians, and the authors conclude that       in these early societies was instead ruled either
+“to understand state building . . . one needs to     by “reciprocity” or by “redistribution.” The mar-
+penetrate beneath the veneer of formal institu-      ket mechanism was not allowed to dominate
+tions and apparently clear goals, down to the        economic life, and demand and supply did not
+                                                       Introduction to the Third Edition              xxiii
+
+set the price but rather tradition or political au-   manufacturing plant, despite the fact that the
+thorities. In modern societies, on the other          author is not a network analyst. Burawoy, who
+hand, especially in the nineteenth century, it        himself worked in the factory, found that to
+was exactly “the price-making market” that de-        avoid monotony and boredom, the workers in
+termined all of economic life. A new logic ruled      various ways tried to compete among them-
+these societies, and it was one according to          selves. This game of “making out” is what kept
+which economic action could not be “embed-            the workers going during the long hours of
+ded” in society. The economy, as Polanyi (1957,       work, and they also related to the other workers
+pp. 43 and 68) phrased it, was in this type of        in terms of this game.
+society “directed by market prices and nothing            As another example of how the embedded-
+but market prices” and “human beings behave           ness approach can help in analyzing economic
+in such a way as to achieve maximum money             reality from a sociological perspective, we will
+gains.” In brief, the Industrial Revolution had       cite the case of entrepreneurship, since this is
+ﬁnally created just the kind of society presup-       often cast in individualistic terms. But most
+posed in conventional economic theory.                forms of entrepreneurship are centered around
+    But if we apply a network perspective to the      ﬁrms and interaction, rather than around the
+kind of societies Polanyi discusses and take a        activities of a single, heroic actor (see e.g., Swed-
+careful look at their social structures, we quickly   berg 2000). Indeed, Schumpeter’s (1934) in-
+see that the level of “embeddedness” varies           tuition that entrepreneurship can best be
+considerably, both in industrial and in prein-        understood as a novel combination of resources
+dustrial societies. There are preindustrial soci-     represents a useful suggestion in this context.
+eties where people are as obsessed with making        Ronald Burt (1992), for example, has suggested
+money as those in the most capitalistic society.      that entrepreneurship comes about when a
+This is the case with, for example, some tribes       businessperson succeeds in linking or mediating
+in the Melanesian region north of Australia (see,     between two different groups who need one
+e.g., Pospisil 1963). But if we look at capitalist    another, say a group of sellers and a group of
+societies, we ﬁnd that economic action is not         buyers. Also drawing on a network perspective,
+necessarily “disembedded,” as Polanyi thought.        Mark Granovetter (1995) has shown that some
+Rather, economic actions are embedded in a dif-       people who are not particularly good entrepre-
+ferent way. In brief, network analysis can help       neurs in their homeland can be transformed in
+to address many of the problems traditionally         this respect when they go and live in another
+associated with Polanyi’s substantivist theory.5      country. The sociological explanation is that in
+    By using the term “network” we do not mean        the person’s home country he or she is expected
+to impose an imperialist claim over other in-         to give employment to relatives if the business
+terpretations in economic sociology, such as          is proﬁtable. In the new country, on the other
+Weberian theory, symbolic interaction, or sim-        hand, this obstacle does not exist or is not as
+ply the claim that society consists of social         easily enforceable—and this makes it possible
+groups. Rather, our claim is that regardless of       for the businessman to expand his or her en-
+the perspective one identiﬁes with in sociology,      trepreneurial skills more freely.
+it is absolutely essential to look at the actual,         We stress that network analysis can be ap-
+concrete interactions of individuals and groups.      plied not only to topics that are traditionally of
+The analysis needs to be driven by a desire for       sociological concern, but also to those that are
+exploration, not by a desire for conﬁrmation.         just as much of interest to economic theory, such
+In, for example, Michael Burawoy’s neo-Marxist        as the management of trust and malfeasance.
+Manufacturing Consent (1979) we ﬁnd an ex-            For a discussion of these two particular topics,
+cellent “network” analysis of work in a Chicago       the reader is referred to the discussion in Mark
+xxiv     Introduction to the Third Edition
+Granovetter’s “Economic Action and Social            nomic as well as social forces appears also in
+Structure” (Chapter 2 of this reader). Moreover,     macroeconomist Arthur Okun’s Prices and
+the whole question of price formation—so cen-        Quantities. Okun discusses two models for how
+tral to neoclassical theory—can be illuminated       prices are formed in product markets: “auction-
+by a network approach. Polanyi had claimed           market prices” and “customer-market prices.”
+that prices in preindustrial societies were deter-   The former are characterized by the fact that
+mined primarily by tradition (where the main         they are shaped exclusively by demand and sup-
+principle of economic life was “reciprocity”) or     ply and thereby ﬁt the classical paradigm of
+by command (where the guiding principle was          continuous market-clearing. This is typical,
+“redistribution”). Marshall Sahlins later tried      Okun says, of certain homogeneous products,
+to bolster Polanyi’s case, especially in Stone Age   such as agricultural and mining products. More
+Economics. In this work Sahlins (1974, pp. 277–      common, however, are “customer-market prices,”
+314) argues in great detail that rates of exchange   or prices where the social relationship between
+in preindustrial societies are not set through de-   the buyer and the seller inﬂuences the price in
+mand and supply. What happens instead is that        combination with the ordinary demand and
+a certain rate is set, which is then maintained      supply forces. “Customers avoid shopping costs
+unless something of major importance occurs—         by sticking with their supplier much as workers
+which results in the setting of a new rate.          avoid search costs by sticking with their em-
+    Sahlins’s analysis, however, can be reinter-     ployer” (Okun 1981, p. 142). Under which cir-
+preted from a network perspective. On closer         cumstances social forces or the demand-supply
+inspection, it becomes clear that Sahlins has        forces predominate in forming a particular price
+not at all succeeded in showing that demand          is something for concrete research to show. In
+and supply have no impact on the rate of ex-         his essay in the Journal of Economic Perspectives,
+change. What he does show is just that prices        Mark Granovetter (Chapter 3 in this book) sets
+are “sticky”—that is, they respond only to           out a series of ways in which social structure
+major shifts in demand and supply. And the           may impact prices in ways that purely economic
+reason for the “stickiness” is that the economic     theory does not anticipate.
+relations are embedded in networks that restrain         But before leaving this topic, we should note
+the pure economic forces. Our main conclusion        that in the past decade, an increasing number
+is that what Sahlins demonstrates is not the ab-     of economists have become interested in the
+sence of supply-demand inﬂuence on prices,           impact of social networks on economic out-
+but rather that prices in preindustrial societies    comes. An excellent summary of this stream of
+are essentially set through a mixture of social      research is presented in Matthew Jackson’s So-
+inﬂuence and demand-supply. Fernand Braudel          cial and Economic Networks (2008).
+has come to a similar conclusion in his master-
+ful analysis of markets in Civilization and Cap-     3. The Social Construction
+italism. Polanyi, he here says, is clearly wrong     of Economic Institutions
+in arguing that in preindustrial society demand      We do not mean to give the impression that
+and supply play no role, while in industrial so-     economic sociology is mainly concerned with
+ciety they alone account for the price. In           microeconomic events; this would be inconsis-
+Braudel’s (1985) words, “It is too easy to call      tent with our arguments against reductionism.
+one form of exchange economic and another            On the contrary, economic sociology has a long
+social. In real life, all types are both economic    tradition of large-scale analysis, as evidenced
+and social” (p. 227).                                by the monumental works on capitalism by
+    Braudel’s insight that in contemporary, cap-     Marx, Weber, and Schumpeter. Economists
+italist societies prices are also set through eco-   have recently begun to look at institutions and
+                                                      Introduction to the Third Edition            xxv
+
+tried to integrate them into their analyses—         world with which it is concerned is a frictionless
+especially in the New Institutional Economics        one in which institutions do not exist and all
+(e.g., Furubotn and Richter 2005; Ménard and         change occurs through perfectly operating mar-
+Shirley 2008). From the viewpoint of economic        kets” (North 1981, p. 5).
+sociology, it is of course welcome that main-            But scholars operating within the New In-
+stream economics now attempts to analyze in-         stitutional Economics nevertheless build directly
+stitutions (after having been extremely hostile      on the basis of neoclassical economics. Note that
+to earlier institutionalism), and this constitutes   in the quote above, North says that neoclassical
+one area where a dialogue between economists         economics only “appears” to beg all the inter-
+and sociologists is possible. But how successful     esting questions. He actually continues, “In
+have economists actually been in integrating         short, the costs of acquiring information, un-
+an analysis of institutions into mainstream eco-     certainty, and transaction costs do not exist [in
+nomics? And how “social” are the analyses by         neoclassical economics]. But precisely because
+the economists of social institutions? How do        of this nonexistence, the neoclassical formula
+they compare to the equivalent efforts by eco-       does lay bare the underlying assumptions that
+nomic sociologists to analyze institutions?          must be explored in order to develop a useful
+    According to Oliver Williamson (1975, pp.        theory of structure and change” (North 1981,
+1–19; 1985, pp. 15–42), who has sketched the         p. 5). Williamson (1975, p. 1) expresses essen-
+history of the New Institutional Economics,          tially the same idea when he says that as opposed
+the interest in institutions reached an absolute     to the “old” institutionalists like Veblen (whom
+nadir among economists just after World War II.      he depicts as uninteresting and unsophisticated),
+Things started to change in the early 1960s with     the “new” institutionalists “regard what they are
+works by such scholars as Coase, Alchian, Arrow,     doing as complementary to, rather than a sub-
+and Chandler on property rights, social costs,       stitute for conventional [economic] analysis.”
+costs of information, and business organization.         New institutionalists represent a somewhat
+By the mid-1970s a “critical mass” had been          heterogeneous collection of economists. For
+reached in the New Institutional Economics,          Williamson (1985, pp. 1 and 17), “economiz-
+and after this date the growth was exponential.      ing on transaction costs” is the key to investi-
+    Key works on institutions by economists,         gating “the economic institutions of capitalism.”
+not all of which ﬁt into what has been called        In Andrew Schotter’s work The Economic
+the New Institutional Economics, include             Theory of Social Institutions (1981), on the other
+Williamson’s seminal work, Markets and Hier-         hand, the basic approach is game theoretic,
+archies (1975), Kenneth Arrow’s The Limits           and institutions are essentially viewed as ways
+of Organization (1974), Richard Nelson and           of solving “social coordination games,” that is,
+Sidney Winter’s An Evolutionary Theory of            of preventing individual rational actions from
+Economic Change (1982), Douglass North’s In-         having irrational collective results. However,
+stitutions, Institutional Change and Economic        game theory, it should be added, can also be
+Performance (1990), and Avner Greif ’s Institu-      used to analyze institutions from other perspec-
+tions and the Path to the Modern Economy (2006;      tives, say from an evolutionary one (e.g., Bowles
+see also North and Thomas 1973; North 2005).         2004). More recently, economists have also
+    All these works have in common a belief that     started to discuss how new institutions in so-
+mainstream economics should deal with insti-         ciety can be constructed with the help of eco-
+tutions but does not do so. “From the view-          nomic theory, so-called institutional design
+point of the economic historian this neoclassical    (e.g., Merton 1995, Myerson 2006).
+formulation [in mainstream economics] appears            Another version of how economists view in-
+to beg all of the interesting questions. The         stitutions can be found in the works of Douglass
+xxvi     Introduction to the Third Edition
+North (e.g., North and Thomas 1973; North           Granovetter 1985; compare Oberschall and
+1981, 1990, 2005; Denzau and North 1994).           Leifer 1986). Consider Andrew Schotter’s (1981,
+North and Thomas (1973, p. 1) write that “eﬃ-       pp. 1–2; emphasis added) stated preference for
+cient economic organization is the key to growth;   hypothetical history to actual history: “the prob-
+the development of an eﬃcient economic or-          lem facing social scientists is to infer the evo-
+ganization in Western Europe accounts for the       lutionary problem that must have existed for the
+rise of the West. Eﬃcient organization entails      institution as we see it to have developed.”
+the establishment of institutional arrangements         But some work in this broad tradition does
+and property rights that create an incentive to     attend to historical sequences. Alfred Chandler,
+channel individual economic effort into activ-      for example, formally a business historian, makes
+ities that bring the private rate of return close   arguments similar to those of the New Institu-
+to the social rate of return.”                      tional Economics. His innovative work on the
+    Central to the argument of North and            emergence of the large American corporation
+Thomas, as to most economists, is the concept       suffers nonetheless from a functionalist ten-
+of eﬃciency. Institutions, it is argued, tend to    dency to assume that major developments, such
+emerge as eﬃcient solutions to market failures      as this emergence, must have been a solution
+(e.g., Bates 1994). Another common feature          to a problem. Thus he argues that the increasing
+is the assumption that although most of the         dominance of professional management and
+economy can be analyzed perfectly well with         the adoption of multidivisional structure by
+the help of rational choice (and with disregard     corporations was an eﬃcient response to the
+for the social structure), there do exist a few     advances of technology and the emergence of
+cases where you have to take institutions into      a national market in the early twentieth century.
+account—and it is only here that a “social”         Professional management was needed to manage
+analysis is needed.                                 the vast new volumes of goods that could be
+    This way of arguing, it should be empha-        sold under these new conditions, and this meant
+sized, makes for a type of analysis that is only    that the “invisible hand” of the market was sup-
+superﬁcially social. There is ﬁnally also the       planted by the “visible hand” of trained man-
+worrisome fact that when economists analyze         agers. The resulting increase in corporate size
+institutions, they feel no need to take into ac-    could best be managed by adopting the decen-
+count how and why the actors, in their own          tralization entailed in the multidivisional form.
+view, do as they do. This information is of no          A number of sociologists have challenged
+relevance to those economists who are behav-        Chandler’s analysis, including his way of ana-
+iorists, and who are conﬁdent that they can ﬁg-     lyzing the rise of economic institutions (e.g.,
+ure out on their own what is going on, with the     Roy 1990). Chandler’s error is essentially that
+help of actors’ “revealed preference.” These two    he uses the result of a process to explain why it
+limitations—inattention to social structure and     occurred to begin with. In this particular case,
+to the beliefs of individuals—make the New          more concretely, the rise and existence of the
+Institutional Economics into a kind of analysis     big corporation around the turn of the twenti-
+that can best be characterized as a science of      eth century is seen as a proof that it ﬁlled a
+what economists think about what is happening       function, namely that it ﬁtted in very well with
+in the economy.6                                    the new technologies and the national market.
+    To sociologists, making the assumption that     Chandler argues that it would have been ineﬃ-
+institutions represent eﬃcient solutions to mar-    cient for the American economy to continue
+ket failures means that historical and empirical    to have a type of corporation structured to ﬁt
+proofs tend to be disregarded and that a stark      an earlier situation, where markets were local
+functionalism often informs the analysis (e.g.,     and the technology was much less sophisticated.
+                                                      Introduction to the Third Edition            xxvii
+
+But why and how these eﬃcient solutions arose            But if we look at the way this market has
+receives little persuasive argument, something       come into being, she answers, we ﬁnd neither
+that is damaging to Chandler’s case since many       an “invisible hand” nor a functional need driv-
+economic outcomes are not eﬃcient at all, so         ing the process. The computerized market was
+that it can hardly be assumed that eﬃcient out-      instead the result of a sharp interest struggle be-
+comes arise automatically.                           tween certain strawberry producers and their
+    Functionalism not only underestimates the        distributors. A few years earlier the producers
+role of alternative outcomes or counterfactuals      had mustered the force to overthrow the tradi-
+but also the role of errors in history. One inter-   tional, “ineﬃcient” way of selling strawberries
+esting exception to this tendency can be found       that in their opinion favored the distributors.
+in the work of Douglass North. He argues that        Together with a local administrator, who had
+one should analyze economic events not only          been trained in economic theory and who had
+in terms of “allocative eﬃciency” but also in        his own reasons for backing the producers, the
+terms of “adaptive eﬃciency,” in which trial and     new computerized market was organized.
+error plays a key role (North 1990, p. 80). At           This new type of market will last, the author
+one point North (1993, p. 252) even states that      adds, only as long as the present balance of
+“ineﬃcient . . . institutions are the rule, not      interests between producers and distributors
+the exception.” Although North never states          remains roughly the same. Thus, without un-
+that errors constitute a natural part of the eco-    derstanding this historical sequence and the
+nomic process, as does, for example, Bernard         power struggle, an analyst might mistakenly as-
+Bailyn (1979), he at least accords them a place      sert that this arrangement evolved because it
+in his analysis.                                     was the most eﬃcient way to market strawber-
+    Despite many fine sociological studies of        ries, and take this as still another “proof ” of a
+economic institutions, relatively little attention   theory like the New Institutional Economics.
+has been paid to the elaboration of a sociolog-          Garcia-Parpet’s notion that economic ideas
+ical theory of economic institutions. But there      under certain circumstances can be transformed
+does exist a fairly sustained attempt by some        into existing reality—in this case a new type
+to argue that economic institutions can be           of market, housed in a specially constructed
+conceptualized as “social constructions.” In         building—has become a popular way of ana-
+France, for example, a theme issue of Pierre         lyzing the role that economic theory plays in
+Bourdieu’s journal Actes de la Recherche en Sci-     the modern world, so-called performativity
+ences Sociales in 1985 was devoted to “the so-       theory (see, e.g., MacKenzie, Muniesa, and Siu
+cial construction of the economy.” In her            2007). Its ﬁrst theoretician was Michel Callon,
+important article “The Social Construction           who is inspired by the new type of sociology of
+of a Perfect Market,” Marie-France Garcia-           science pioneered by Bruno Latour (e.g., Callon
+Parpet (2007) describes a very modern situa-         1998a; Callon, Millo, and Muniesa 2007).
+tion with buyers and sellers of strawberries         What some consider the most successful study
+negotiating with each other via electronic           of this type is the analysis of the Chicago Board
+screen in a building specially constructed for       Options Exchange and of how a theory of op-
+this purpose. In one part of the building the        tions valuation shaped practice in its own
+strawberries are displayed; in another the sell-     image, by Donald MacKenzie and Yuval Millo
+ers sit and watch the screen; and in a third we      (Chapter 14 of this reader).
+find the buyers interacting with the sellers via         An attempt to further elaborate the idea of
+the same screen. What could be a better illus-       “social construction” in the economy has been
+tration of the neoclassical view of the market       made by Mark Granovetter (1992; Granovetter
+than this? the author asks.                          and McGuire 1998; Granovetter 2002), who
+xxviii   Introduction to the Third Edition
+draws on three ideas: the concept of “the social       eventually changed, but by this time corpora-
+construction of reality” from the sociology of         tions had already bought QWERTY machines
+knowledge; the idea of path-dependent se-              and secretaries had learned to type with the
+quences from economics; and the concept of             QWERTY keyboard. To switch to a more eﬃ-
+social networks. In the last of these articles, Gra-   cient keyboard had become—and apparently
+novetter also tries to link microlevel action to       remains—ineﬃcient, at least in the short run.
+macrolevel patterns.                                   QWERTY, in brief, had been “locked in.”7
+    Peter Berger and Thomas Luckmann, in The               Granovetter has generalized the idea of path-
+Social Construction of Reality (1966), argue (in-      dependent development to organizational and
+spired by Max Weber and Alfred Schutz) that            institutional forms, arguing that economic in-
+institutions are not the objective, “external” re-     stitutions are constructed by the mobilization
+alities that at ﬁrst sight they may seem. Instead      of resources through social networks, conducted
+they are typically the result of a slow, social cre-   against a background of constraints given by
+ation; a way of doing something “hardens” and          previous historical development of society,
+“thickens,” and ﬁnally becomes “the way things         polity, market, and technology. In one case
+are done.” When an institution is ﬁnally in ex-        study, which they argue illustrates the “social
+istence, people orient their actions to a sanc-        construction of industry,” Granovetter and
+tioned set of activities, treating the pattern as      McGuire (1998) discuss the origins of the Amer-
+one that exists out of time and feeling that           ican electrical utility industry. In the 1880s, it
+things could not be otherwise. But this sense          was by no means clear that the industry would
+of institutions as external and objective is a sort    take the present form of investor-owned utility
+of obfuscation that society works on its mem-          companies generating power in central stations
+bers, and Berger and Luckmann (1966, pp. 54–           for large areas. Instead, there were other possi-
+55) emphasize throughout their work that “it           bilities, such as generation of power by each
+is impossible to understand an institution ad-         household and business with its own equip-
+equately without an understanding of the his-          ment (“isolated stations”), and public owner-
+torical process in which it was produced.”             ship of utility ﬁrms.8
+    A similar approach to institutions has been            Why did only one of these alternatives come
+developed in the economics of technology.              to overwhelmingly dominate? Granovetter and
+Here, the term “path-dependent development”            McGuire (1998) argue that given the state of
+is associated with the names of Paul David             technology and the political and economic sit-
+(1986) and Brian Arthur (1989), and more               uation, all three were originally possible. The
+generally with the emergence of complexity             networks of two central individuals were, how-
+analysis in physics and economics (e.g., Wal-          ever, crucial in steering the industry into its
+drop 1992). With reference to alternative tech-        present form. In the 1880s, the efforts and re-
+nological developments and standards, David            source mobilization of Thomas Edison over-
+and Arthur show that the most eﬃcient solu-            came the preference of such powerful bankers
+tion does not always win out; chance elements          and ﬁnanciers as J. P. Morgan for isolated sta-
+often interfere at an early stage of a process, al-    tions, and tipped the balance to central gener-
+tering its course. A striking example is the de-       ation of power. Then Samuel Insull, who had
+velopment of the typewriter keyboard, as               come to America from Britain in 1881 at the
+described by Paul David (1986). He argues that         age of twenty-one to be Edison’s private secre-
+early in the history of the typewriter it made         tary, inﬂuenced much of the industry’s remain-
+sense, from a technical viewpoint, to arrange          ing history. Arriving in 1892 in Chicago to take
+the letters so that the upper left line reads          over the small and new Chicago Edison, Insull
+Q-W-E-R-T-Y. Typewriter technology, however,           ﬁrst mobilized resources through his own net-
+                                                       Introduction to the Third Edition             xxix
+
+work to reshape Chicago Edison and eventually         wise, a dynamic analysis is needed and it is in
+used this as a template for the entire industry.      such cases that network mobilization comes to
+Central in this effort was his position as a          center stage.9
+“bridge” among networks of politicians, ﬁnan-
+ciers, and inventors. Mobilization through so-                   THE MACROECONOMY
+cial networks had helped to decide which of           We will say less here about the macroeconomy,
+the three alternatives came to dominate. In an-       in part because of the enormity of the subject.
+other article, Yakubovich, Granovetter, and           We note that several valuable attempts to deal
+McGuire (2005) argue that even the highly             with “the big picture” in economic sociology
+technical features of electricity pricing that came   already exist. There are ﬁrst of all the three great
+to dominate the American industry resulted            classics: Marx’s Capital ([1867] 1967), Weber’s
+from the particular way ideas and resources           Economy and Society ([1922] 1978), and
+were mobilized through social networks and            Durkheim’s The Division of Labor in Society
+trade associations and were not consistent with       ([1893] 1984). The reader may also consult a
+overall economic eﬃciency.                            few other works, especially Weber’s General Eco-
+    Granovetter and McGuire (1998) also em-           nomic History ([1923] 1981), Schumpeter’s
+phasize that although Edison and Insull were          Capitalism, Socialism and Democracy ([1942]
+brilliant manipulators and made strenuous ef-         1975), Wallerstein’s The Modern World-System
+forts to shape and reshape their network re-          (1974–1989), and Braudel’s Civilization and
+sources, many of these resources existed prior        Capitalism (1985). All of these present their
+to and/or independently of their efforts—such         own version of what makes the world economy
+as the crucial links between industrialists and       develop in one direction rather than another. At
+ﬁnanciers in Chicago and London, central in           first it may seem that the giant economic pro-
+Insull’s successful evasion of the power of hos-      cesses discussed in these works have little in
+tile New York bankers, such as J. P. Morgan. It       common with our basic principles about eco-
+was thus neither the great men nor the social         nomic action and the social construction of the
+structure that determined the outcome but the         economy. But we would suggest that even giant
+interaction between the two under speciﬁc his-        economic formations—say, postwar capitalism—
+torical and institutional circumstances.              constitute distinct social constructions to which
+    To summarize, in the sociological analysis        economic actors orient their actions.
+of the economy, institutions are often under-             It is clear that today’s sociologists have a lot
+stood as social constructions. This idea goes         of work left to do on macroeconomic issues of
+back to some early sociologists and also seems        this type. There exists, for example, a sophis-
+worthwhile today—not least to bring out the           ticated sociological debate about the role of the
+difference between the sociological and the eco-      state in the economy that should be taken into
+nomic perspective on institutions. To this we         account in economic sociology (see, e.g., Evans
+may add, for today’s research agenda, that net-       1995; Hall and Soskice 2001; Block and
+works may play a crucial role especially at an        Evans 2005; Huber and Stephens 2005). But
+early stage in the formation of an economic in-       one can also increasingly ﬁnd studies of macro-
+stitution, but once the development is “locked        economic phenomena that have been produced
+in,” their strategic importance may decline. We       by economic sociologists (e.g., Fligstein 2008;
+emphasize thereby that only a dynamic analysis        Babb 2009). Among the selections in this vol-
+can handle the problem of institution forma-          ume, those of Collins (Chapter 20), Streeck
+tion in the economy. In cases where there is in       (Chapter 22), and Walder (Chapter 25) point
+fact only one viable equilibrium, then a static       the way toward some of these important
+type of analysis may be suﬃcient. But other-          macroeconomic issues as well.
+xxx      Introduction to the Third Edition
+    Daunting as the vast agenda that we have         ther elaborate on these basic principles, espe-
+sketched for the micro- and macrosociology of        cially that economic action is always social and
+economic life may be, we believe that economic       in one way or another “embedded.” In “The
+sociology has now built a suﬃciently solid the-      Economy as Instituted Process” (Chapter 1)
+oretical structure that it can approach these        Polanyi asserts that economic life in preindus-
+problems with a certain amount of conﬁdence          trial societies is always embedded in various
+and anticipation of exciting new developments        noneconomic institutions, and it is also in this
+(see Granovetter 2002, for preliminary argu-         text that he introduces his well-known typology
+ments about what direction these might take).        of the three ways in which an economy can be
+It is our hope that the third edition of this vol-   integrated: reciprocity, redistribution, and ex-
+ume, by providing some guide to this type of         change. In “Economic Action and Social Struc-
+analysis, will add to the gathering momentum.        ture” (Chapter 2) Granovetter reformulates
+                                                     parts of Polanyi’s argument for contemporary
+                     • • •                           societies with advanced economies. He argues
+                                                     that networks are very useful in analyzing em-
+            A NOTE ON THE                            beddedness and criticizes the New Institutional
+      SELECTIONS IN THIS VOLUME                      Economics on a number of points relating to
+We present in this volume a selection of some        its nonsocial analyses of institutions. This ap-
+of what we believe to be the most interesting        proach is further discussed in “The Impact of
+work done in modern economic sociology,              Social Structure on Economic Outcomes”
+along with some classic works that have set the      (Chapter 3), an article written for an audience
+scene for current efforts. The economics of ed-      of economists. The empirical examples he pres-
+ited volumes constricts our selection to a far       ents fall within the areas of labor markets,
+greater extent than it would have a few decades      prices, productivity, and compliance. Swedberg
+ago. Thus, many very important articles and          (Chapter 4) presents and discusses Weber’s key
+authors could not be included even in our ex-        concepts in economics and sociology, which to
+panded third edition. We propose only to whet        some extent parallel those of Polanyi, but also
+the appetite of readers who, we hope, will be        have their own distinct character and are far
+drawn from a number of different disciplines.        more systematic in nature.
+Because our selection is necessarily limited, we         Two readings in Part 1 discuss the popular
+have composed extensive annotated references         concept of social capital: Pierre Bourdieu’s “The
+following each article or excerpt, which put the     Forms of Capital” (Chapter 5) and Alejandro
+piece in intellectual context, follow up debates     Portes and Julia Sensenbrenner’s “Embedded-
+that were stimulated by or resulted from the         ness and Immigration: Notes on the Social De-
+work, and suggest other sources to give the in-      terminants of Economic Action” (Chapter 6).
+terested reader a fuller picture of the subject      Bourdieu’s article has become something of a
+area. Each of our selections should thus be seen     classic and contains useful deﬁnitions of eco-
+as a somewhat arbitrary entry point into a           nomic, cultural, and social capital. The last of
+complex network of literature on a series of re-     these three major forms of capital (or power)
+lated subjects.                                      consists mainly of connections and social rela-
+    There is no “best” way to read the items in      tionships that can be of help to the individual.
+this anthology. We suggest beginning with the        Portes and Sensenbrenner suggest that trust and
+Introduction and paying particular attention         solidarity are central to the existence of social
+to the section called “Basic Principles of Eco-      capital, but also note that these two phenomena
+nomic Sociology.” The ﬁrst four articles in Part     under certain circumstances may lead to free
+1 by Polanyi, Granovetter, and Swedberg fur-         riding, leveling pressures, and the like. In ad-
+                                                     Introduction to the Third Edition             xxxi
+
+dition, they supply many useful suggestions for     involving inequalities on arguments from neo-
+what causes solidarity and trust, and ultimately    classical economics. Stewart Macaulay adds fur-
+then social capital.                                ther complexity to the issue of what type of
+    It is possible to read the remaining parts in   theory and what kind of values will ultimately
+different order, depending on one’s purpose or      prevail, by showing that businessmen and busi-
+prior knowledge. But there may be some ad-          nesswomen often prefer to decide conﬂict with-
+vantage in following the order in which we          out recourse to the legal system, even when such
+have placed the texts. Part 2 (“The Sociology       recourse is possible (Chapter 11). Although
+of Markets”) begins with an article that em-        most economic actions in modern society have
+phasizes the need to draw both on an economic       a legal dimension, the classic article by Ma-
+approach and a social approach when analyz-         caulay illustrates that the role of law in the econ-
+ing the market. Clifford Geertz, the well-          omy is complex.
+known anthropologist, argues in “The Bazaar             The next article suggests that the role of em-
+Economy” (Chapter 7) that one can get a bet-        beddedness in markets is by no means simple
+ter grasp of the way a traditional bazaar works     and can in some cases even seem paradoxical
+by using the economists’ theory of search for       (Chapter 12). Drawing on ethnographic re-
+information.                                        search on women’s clothing producers, Brian
+    Geertz’s article is followed by two articles    Uzzi shows that the impact of economic actions
+(Chapters 8 and 9) that suggest that it is not      being embedded in social relations may vary.
+possible to understand an economic institution      Although some social relations may help to
+(here: life insurance) without incorporating a      solve certain problems for a ﬁrm, others may
+sociological approach and discussing the values     impede its progress.
+it embodies. In the ﬁrst article, by Viviana            The two last articles in this part of the reader
+Zelizer, the introduction of life insurance into    have been chosen to illustrate the progress in a
+the nineteenth-century United States is ana-        new and ﬂourishing branch of economic soci-
+lyzed; the author shows how it initially evoked     ology: the sociological analysis of ﬁnance. Bruce
+a strong negative moral reaction, which grad-       Carruthers discusses different types of banks
+ually was softened. In the second article, Sarah    and how their operations are related to regula-
+Quinn looks at a later stage in the history of      tion, public policy, networks, and inequality
+life insurance, once it was accepted. From the      (Chapter 13). Donald MacKenzie and Yuval
+early twentieth century, she shows, a so-called     Millo then analyze a ﬁnancial derivative market
+secondary market in life insurance emerged.         with the help of the theory of performativity
+Also in this case, when life insurance policies     (Chapter 14). Using the 1987 crash as their
+were traded just like any other good, a negative    main example, they show that while the notion
+reaction developed that had to be dealt with,       of performativity captures some aspects of what
+since the buyer of someone else’s life insurance    happened when option trading was introduced
+stood to proﬁt from that person’s death, the        into the United States, there also exist some im-
+sooner the better.                                  portant facts it cannot explain.
+    That there exists a moral dimension to some         In Part 3 of the anthology—“The Sociology
+economic phenomenon does not mean that              of Firms and Industries”—we have included
+only one type of theory can explain it. This is     readings from the traditions of industrial and
+a point that William Bridges and Robert Nelson      organizational sociology that are of great interest
+are interested in making, and they do so by an-     to economic sociology. George Strauss’s “Group
+alyzing the case of gender inequality in pay        Dynamics and Intergroup Relations” (Chapter
+(Chapter 10). They point out that federal courts    15), for example, is a highly interesting analy-
+have increasingly based their rulings in cases      sis based on participant observation of what
+xxxii    Introduction to the Third Edition
+happened in a toy factory when the incentives             The fourth and last part of the anthology
+were changed for one small group of workers.          introduces readings that show that economic
+The general thrust is that a ﬁrm or a factory         sociology is not only interested in microevents
+constitutes a distinct social system of its own,      in the economy but also in broad, macroeco-
+in which each part affects all other parts. The       nomic phenomena. Being comparative is a way
+next reading—excerpted from Melville Dalton’s         to counteract ethnocentrism and intellectual
+“Men Who Manage” (Chapter 16)—is also the             myopia, and being historical helps to avoid
+result of participant observation, and the au-        trendiness and hasty generalizations. Randall
+thor’s general contention is that strife and strug-   Collins’s “Weber’s Last Theory of Capitalism”
+gle within a ﬁrm are just part and parcel of the      (Chapter 20) exposits and extends some of the
+productive process. Conﬂict is not, in other          seminal ideas of Max Weber on the birth of
+words, something that either can or should be         modern, rational capitalism. The way capitalism
+eliminated, as economic theory would have us          has developed outside of Western countries is
+believe with its insistence that the economy          discussed in Ronald Dore’s “Goodwill and the
+must be frictionless in order to function well.       Spirit of Capitalism” (Chapter 23). Weber was
+The article by Arthur Stinchcombe, “Bureau-           convinced that in order to properly grasp the
+cratic and Craft Administration of Production”        nature of Western capitalism, you also have to
+(Chapter 17), argues against the common no-           understand something about the way the econ-
+tion that there exists only one rational way of       omy works in other parts of the world. By con-
+organizing production. In the construction            trasting the manner in which industry operates
+industry, as Stinchcombe shows, decentraliza-         in Japan to the West, Dore clearly follows in
+tion is much more rational than centralization.       this tradition.
+The latter, in Stinchcombe’s terminology, may             Four articles in this section draw on a com-
+better suit “bureaucratic industries” than “craft     parative approach. In “Why the Economy Re-
+industries.” Paul Hirsch’s analysis in “Processing    ﬂects the Polity: Early Rail Policy in Britain,
+Fads and Fashions” (Chapter 18) makes a sim-          France, and the United States” (Chapter 21),
+ilar point but in reverse: certain phenomena in       Frank Dobbin discusses the different industrial
+the cultural industries (books, records, and          policies vis-à-vis the railroads that emerged in
+movies) that may look quite irrational to the         nineteenth-century France, England, and the
+casual observer are in fact perfectly rational—       United States. Dobbin’s thesis is that the indus-
+once you understand the social structure of           trial policies in each of these three countries
+these industries.                                     were very much inﬂuenced by their respective
+    The article by AnnaLee Saxenian addresses         political culture. Nicole Biggart and Mauro
+a quite different and more modern industrial          Guillén draw on a sample of four countries to
+setting, while introducing as well the topic of       show that a country’s potential for economic
+innovation and geography (Chapter 19). Using          development is closely related to its speciﬁc con-
+Silicon Valley and Route 128 in Massachusetts         stellation of social and economic institutions
+as her examples, Saxenian argues that in a com-       (Chapter 24). The case they use to make their
+plex and rapidly changing industry characterized      point is that of the automobile assembly and
+by high technology, large ﬁrms and autarkic           component industries in South Korea, Taiwan,
+vertical integration may be at a great disadvan-      Argentina, and Spain. Wolfgang Streeck ad-
+tage compared to a regional form of organiza-         dresses a similar issue in his presentation and
+tion in which a few large ﬁrms are integrated         discussion of the literature on varieties of cap-
+with a complex network of small ﬁrms with a           italism (Chapter 22). But he also raises the
+high level of interﬁrm cooperation and an em-         question of whether it is important, when an-
+phasis on rapid technological development             alyzing a country’s economic situation, to look
+through outsourcing and specialization.               at the general features of capitalism. The section
+                                                           Introduction to the Third Edition                  xxxiii
+
+ends with Andrew Walder’s article on the tran-                6. But we note that in his later works North has
+sition from state socialism to systems with more          swerved dramatically from this earlier view, arguing
+capitalist features that is currently under way           the centrality for economic outcomes of actors’ “be-
+in the former Soviet Union and its satellites,            lief systems” (North 1990, 2005).
+                                                              7. More orthodox economists and economic his-
+and to a surprising extent in societies still nom-
+                                                          torians have raised doubts about the validity of
+inally socialist, such as China and Vietnam.
+                                                          this particular example, but as Paul David and others
+Walder outlines the complex interaction be-               point out, the value of the general argument does
+tween political and economic factors in these             not depend on any particular case, and there are by
+countries, explains leading theories of how               now enough such cases that it seems highly unlikely
+these countries functioned during the state so-           that they can all be successfully challenged.
+cialist period, and explores what light these                 8. This argument derives from work originated
+theories shed on current transformations. In              in Patrick McGuire’s dissertation, The Control of
+doing so, he argues that many of the contro-              Power: The Political Economy of Electrical Utility De-
+versies surrounding this topic arise from an in-          velopment in the United States 1870–1930, unpub-
+adequate understanding of the meaning and                 lished PhD dissertation, Department of Sociology,
+evolution of property rights.                             SUNY–Stony Brook, 1986.
+                                                              9. This assertion is similar in spirit to that of Brian
+                                                          Arthur (1989, 1994) that increasing returns to scale
+Notes
+                                                          in the development of technologies is what generates
+   1. This essay is in French; an English version is
+                                                          the peculiarities of path-dependent development, and
+available upon request from the author.
+                                                          that if the standard assumption of constant returns
+   2. Back issues of this free newsletter are available
+                                                          were met, comparative statics might well be adequate.
+at http://econsoc.mpifg.de/newsletter/newsletter
+_current.asp.
+                                                          References
+   3. This represents a simpliﬁcation. As especially
+                                                            Abolaﬁa, Mitchel. 1984. “Structured Anarchy:
+Alfred Schutz (1971) has argued, both sociology and
+                                                              Formal Organization in the Commodities
+economics have to reconstruct reality in an analytical
+                                                              Futures Market.” Pp. 129–150 in The Social
+fashion and hence use artiﬁcial versions of people
+                                                              Dynamics of Financial Markets, edited by
+(“puppets”). Sociology, however (again according to
+                                                              P. A. Adler and P. Adler. Greenwood, Conn.:
+Schutz), starts out by researching people—and then
+                                                              JAI Press.
+proceeds to the analysis, as opposed to economics.
+                                                            ———. 1998. “Markets as Culture: An Ethno-
+Economics can consequently be characterized as the
+                                                              graphic Approach.” Pp. 69–85 in The Laws of
+economists’ version of what imaginary economic
+                                                              the Markets, edited by M. Callon. London:
+actors do. For Schutz’s critique of economics, see
+                                                              Blackwell.
+Volume 4 of his Collected Papers, especially “The
+                                                            Alesina, Alberto, and Eliana La Ferrara. 2005.
+Problem of Rationality in the Social World.”
+                                                              “Ethnic Diversity and Economic Perfor-
+   4. But compare the emphasis on the idea of
+                                                              mance.” Journal of Economic Literature
+“habit” in some recent heterodox “evolutionary” eco-
+                                                              43:762–800.
+nomics, as in Hodgson 1993.
+                                                            Arrow, Kenneth. 1974. The Limits of Organiza-
+   5. But we oversimplify Polanyi’s complex posi-
+                                                              tion. New York: W. W. Norton.
+tion. Although in many places he argues that the
+                                                            ———. 1998. “The Place of Institutions in the
+nineteenth century ushered in an utterly new type
+                                                              Economy: A Theoretical Perspective.” Pp. 39–
+of society, dominated by the “self-regulating mar-
+                                                              48 in The Institutional Foundations of East
+ket,” he also makes the (incompatible) argument
+                                                              Asian Economic Development, edited by Yujiro
+that such a situation was never really possible except
+                                                              Hayami and Masahiko Aoki. New York: St.
+as an ideological construct or rhetorical device, since
+                                                              Martin’s Press.
+society had to immediately intervene to prevent
+                                                            Arthur, W. Brian. 1989. “Competing Technolo-
+such an awful outcome. Both positions can be
+                                                              gies, Increasing Returns, and Lock-In by His-
+found in his ﬁrst major work, The Great Transfor-
+                                                              torical Events.” Economic Journal 99
+mation (1944).
+                                                              (394):116–131.
+xxxiv    Introduction to the Third Edition
+  ———. 1994. Increasing Returns and Path De-            Block, Fred, and Peter Evans. 2005. “The State
+    pendence in the Economy. Ann Arbor: Univer-           and the Economy.” Pp. 505–526 in The
+    sity of Michigan Press.                               Handbook of Economic Sociology, 2nd ed.,
+  Aspers, Patrik. 2010. Orderly Fashion: A Sociol-        edited by N. Smelser and R. Swedberg. New
+    ogy of Markets. Princeton, N.J.: Princeton            York and Princeton, N.J.: Russell Sage Foun-
+    University Press.                                     dation and Princeton University Press.
+  Babb, Sarah. 2009. Behind the Development             Boltanski, Luc, and Eve Chiapello. 2005. The
+    Banks: Washington Politics, World Poverty, and        New Spirit of Capitalism. New York: Verso.
+    the Wealth of Nations. Chicago: University of       Boltanski, Luc, and Laurent Thévenot. 2006.
+    Chicago Press.                                        On Justiﬁcation: Economies of Worth. Prince-
+  Bailyn, Bernard. 1979. The New England Mer-             ton, N.J.: Princeton University Press.
+    chants in the Seventeenth Century. Cambridge,       Bonacich, Edna. 1973. “A Theory of Middle-
+    Mass.: Harvard University Press.                      man Minorities.” American Sociological Re-
+  Baker, Wayne E. 1984. “The Social Structure of          view 38:583–594.
+    a Securities Market.” American Journal of           Borchardt, Knut. 2002. “Max Weber’s Writings
+    Sociology 89:775–811.                                 on the Bourse: Puzzling Out a Forgotten Puz-
+  ———. 1987. “What Is Money? A Social                     zle.” Max Weber Studies 2 (2):139–162.
+    Structural Interpretation.” Pp. 109–144 in          Bourdieu, Pierre. 2005a. “ Principles of an Eco-
+    Intercorporate Relations, edited by M. S.             nomic Anthropology.” Pp. 193–222 in The
+    Mizruchi and M. Schwartz. Cambridge:                  Social Structures of the Economy. Cambridge:
+    Cambridge University Press.                           Polity.
+  Barber, Bernard. 1995. “All Economies are             ———. 2005b. The Social Structures of the
+    ‘Embedded’: The Career of a Concept, and              Economy. Cambridge: Polity.
+    Beyond.” Social Research 62:388–413.                Bowles, Samuel. 2004. Microeconomics: Behav-
+  Barro, Robert, and Rachel McCleary. 2007. “Po-          ior, Institutions and Evolution. Princeton,
+    litical Economy and Religion in the Spirit of         N.J., and New York: Princeton University
+    Max Weber.” Pp. 190–219 in On Capitalism,             Press and Russell Sage Foundation.
+    edited by Victor Nee and Richard Swedberg.          Braudel, Ferdinand. 1985. Civilization and
+    Stanford, Calif.: Stanford University Press.          Capitalism, 15th–18th Century. Vol. 2: The
+  Bates, Robert H. 1994. “Social Dilemmas and             Wheels of Commerce. London: Fontana
+    Rational Individuals: An Essay on the New             Press.
+    Institutionalism.” Pp. 43–66 in Anthropology        Burawoy, Michael. 1979. Manufacturing Con-
+    and Institutional Economics, edited by James          sent: Changes in the Labor Process Under Mo-
+    M. Acheson. Lanham, Md.: University Press             nopoly Capitalism. Chicago: University of
+    of America.                                           Chicago Press.
+  Beckert, Jens. 2007. Unearned Wealth: A Com-          Burt, Ronald S. 1983. Corporate Proﬁts and
+    parative Sociology of Inheritance Law. Prince-        Cooptation: Networks of Market Constraints
+    ton, N.J.: Princeton University Press.                and Directorate Ties in the American Economy.
+  Beckert, Jens, and Christoph Deutschmann,               New York: Academic Press.
+    eds. 2009. Wirtschaftssoziologie. Wiesbaden:        ———. 1992. Structural Holes: The Social
+    VS Verlag für Sozialwissenschaften.                   Structure of Competition. Cambridge, Mass.:
+  Beckert, Jens, and Milan Zaﬁrovski, eds. 2006.          Harvard University Press.
+    International Encyclopedia of Economic Sociol-      Callon, Michel. 1998a. “Introduction: The
+    ogy. New York: Routledge.                             Embeddedness of Economic Markets in Eco-
+  Berger, Peter L., and Thomas Luckmann. 1966.            nomics.” Pp. 1–57 in The Laws of the Mar-
+    The Social Construction of Reality: A Treatise        kets. London: Blackwell.
+    in the Sociology of Knowledge. New York: An-        ———, ed. 1998b. The Laws of the Markets.
+    chor Books.                                           London: Blackwell.
+  Biggart, Nicole Woolsey. 1989. Charismatic Cap-       Callon, Michel, Yuval Millo, and Fabian
+    italism: Direct Selling Organizations in America.     Muniesa. 2007. Market Devices. London:
+    Chicago: University of Chicago Press.                 Blackwell.
+                                                 Introduction to the Third Edition          xxxv
+
+Carrier, James, ed. 2005. A Handbook of Eco-       morphism and Collective Rationality in Or-
+  nomic Anthropology. Cheltenham, U.K.: Ed-        ganizational Fields.” American Sociological
+  ward Elgar.                                      Review 48:147–160.
+Chandler, Alfred. 1984. “The Emergence of        Dobbin, Frank, and Dirk Zorn. 2005. “Corpo-
+  Managerial Capitalism.” Business History Re-     rate Malfeasance and the Myth of Share-
+  view 58:473–503.                                 holder Value.” Political Power and Social
+Colander, David. 2005. “The Making of an           Theory 17:179–198. See also comments on
+  Economist, Redux.” Journal of Economic Per-      this article on pp. 199–233.
+  spective 19:175–198.                           Durkheim, Emile. (1888) 1978. “Course in So-
+———. 2007. The Making of an Economist,             ciology: Opening Lecture.” Pp. 43–70 in
+  Redux. Princeton, N.J.: Princeton University     Emile Durkheim, On Institutional Analysis,
+  Press.                                           edited by Mark Traugott. Chicago: University
+Coleman, James. 1984. “Introducing Social          of Chicago Press.
+  Structure into Economic Analysis.” American    ———. (1893) 1984. The Division of Labor in
+  Economic Review 74 (2):84–88.                    Society. New York: Free Press.
+Commons, John. 1934. Institutional Economics.    ———. (1895) 1964. The Rules of Sociological
+  Madison: University of Wisconsin Press.          Method. New York: Free Press.
+Cooley, Charles Horton. (1894) 1930. “The        ———. 1897. “Préface.” Année Sociologique
+  Theory of Transportation.” Pp. 17–121 in So-     1:i–vii.
+  ciological Theory and Research. New York:      ———. (1898–1900) 1983. “The Rule Pro-
+  Henry Holt and Company.                          hibiting Attacks on Property.” Pp. 121–170
+———. (1918) 1966. “Valuation.” Pp. 283–            in Professional Ethics and Civic Morals. West-
+  348 in Social Process. Carbondale: Southern      port, Conn.: Greenwood Press.
+  Illinois University Press.                     Durkheim, Emile, and Paul Fauçonnet. 1903.
+David, Paul A. 1986. “Understanding the Eco-       “Sociologie et Sciences Sociales.” Revue
+  nomics of QWERTY: The Necessity of His-          Philosophique 55:465–497.
+  tory.” Pp. 30–49 in Economic History and the   Eccles, Robert G. 1981. “The Quasiﬁrm in the
+  Modern Economist, edited by William N.           Construction Industry.” Journal of Economic
+  Parker. Oxford: Basil Blackwell.                 Behavior and Organization 2:335–357.
+Davis, Gerald. 1991. “Agents Without Princi-     ———. 1985. The Transfer Pricing Problem.
+  ples? The Spread of the Poison Pill Through      Lexington, Mass.: Lexington Books.
+  the Intercorporate Network.” Administrative    Eccles, Robert G., and Dwight Crane. 1988.
+  Science Quarterly 36:583–613.                    Doing Deals: Investment Banks at Work.
+Davis, Lance E., and Douglass C. North. 1974.      Boston: Harvard Business School Press.
+  Institutional Change and American Economic     Eichengreen, Barry. 2010. “The Last Temptation
+  Growth. Cambridge: Cambridge University          of Risk.” National Interest Online March 26.
+  Press.                                         Elster, Jon. 1979. Ulysses and the Sirens. Cam-
+Denzau, Arthur, and Douglass North. 1994.          bridge: Cambridge University Press.
+  “Shared Mental Models: Ideologies and Insti-   ———. 1989. “Social Norms and Economic
+  tutions.” Kyklos 47:3–31.                        Theory.” Journal of Economic Perspectives 3
+DiMaggio, Paul. 1986. “Structural Analysis of      (4):99–117.
+  Organizational Fields: A Blockmodel Ap-        England, Paula, and Nancy Folbre. 2005.
+  proach.” Research in Organizational Behavior     “Gender and Economic Sociology.” Pp. 627–
+  8:335–370.                                       649 in The Handbook of Economic Sociology,
+DiMaggio, Paul, and Hugh Louch. 1998. “So-         2nd ed., edited by N. Smelser and R. Swed-
+  cially Embedded Consumer Transactions: For       berg. New York and Princeton, N.J.: Russell
+  What Kind of Purchases Do People Most            Sage Foundation and Princeton University
+  Often Use Networks?” American Sociological       Press.
+  Review 63 (5):619–637.                         Evans, Peter. 1995. Embedded Autonomy: States
+DiMaggio, Paul, and Walter Powell. 1983.           and Industrial Transformation. Princeton,
+  “The Iron Cage Revisited: Institutional Iso-     N.J.: Princeton University Press.
+xxxvi    Introduction to the Third Edition
+  Fligstein, Neil. 1985. “The Spread of the Multi-        by A. F. Robertson and R. Friedland. New
+     divisional Form Among Large Firms: 1919–             York: Aldine.
+     1979.” American Sociological Review                ——— 1992. “Economic Institutions as Social
+     50:377–391.                                          Constructions: A Framework for Analysis.”
+  ———. 1990. The Transformation of Corporate              Acta Sociologica 35 (1):3–11.
+     Control. Cambridge, Mass.: Harvard Univer-         ———. 1995. “The Economic Sociology of
+     sity Press.                                          Firms and Entrepreneurship.” Pp. 128–165
+  ———. 2001. The Architecture of Markets: An              in The Economic Sociology of Immigration, ed-
+     Economic Sociology of Twenty-First Century           ited by Alejandro Portes. New York: Russell
+     Capitalist Societies. Princeton, N.J.: Princeton     Sage Foundation.
+     University Press.                                  ———. 2002. “A Theoretical Agenda for Eco-
+  ———. 2008. Euroclash: The European Union,               nomic Sociology.” Pp. 35–59 in Economic So-
+     European Identity, and the Future of Europe.         ciology at the Millenium, edited by M. Guillén
+     New York: Oxford University Press.                   et al. New York: Russell Sage Foundation.
+  Fligstein, Neil, and Taekjin Shin. 2007. “Share-      ———. 2005. “Business Groups and Social
+     holder Value and the Transformation of the           Organization.” Pp. 429–450 in The Hand-
+     U.S. Economy, 1984–2000.” Sociological               book of Economic Sociology, 2nd ed., edited by
+     Forum 22 (4):399–424.                                N. Smelser and R. Swedberg. New York and
+  Frisby, David. 1990. “Preface to the Second             Princeton, N.J.: Russell Sage Foundation and
+     Edition.” Pp. xv–xlii in Georg Simmel, The           Princeton University Press.
+     Philosophy of Money, 2nd enlarged ed. Lon-         ———. 2008. “Introduction pour le lecteur
+     don: Routledge.                                      francais.” Pp. 33–43 in Mark Granovetter:
+  Furubotn, Eirik G., and Rudolf Richter, eds.            Sociologie Economique, edited by J-L Laville
+     2005. Institutions and Economic Theory: The          and translated by Isabelle T. Saint-Jean. Paris:
+     Contributions of the New Institutional Eco-          Editions de Seuil.
+     nomics, 2nd ed. Ann Arbor: University of           ———. Forthcoming. Society and Economy: The
+     Michigan Press.                                      Social Construction of Economic Institutions.
+  Garcia-Parpet, Marie-France. 2007. “The Social          Cambridge, Mass.: Harvard University Press.
+     Construction of a Perfect Market.” Pp. 20–53       Granovetter, Mark, and Patrick McGuire. 1998.
+     in Do Economists Make Markets? edited by D.          “The Making of an Industry: Electricity in
+     MacKenzie, F. Muniesa and L. Siu. Prince-            the United States.” Pp. 147–173 in The Laws
+     ton, N.J.: Princeton University Press.               of the Markets, edited by M. Callon. London:
+  Gerschenkron, Alexander. (1952) 1966. “Eco-             Blackwell.
+     nomic Backwardness in Historical Perspec-          Greif, Avner. 2006. Institutions and the Path to the
+     tive.” Pp. 5–30 in Economic Backwardness in          Modern Economy: Lessons from Medieval Trade.
+     Historical Perspective. Cambridge, Mass.:            Cambridge: Cambridge University Press.
+     Harvard University Press.                          Hall, Peter, and David Soskice, eds. 2001. Vari-
+  Granovetter, Mark. (1974) 1995. Getting a Job:          eties of Capitalism: The Institutional Founda-
+     A Study of Contacts and Careers, 2nd ed.             tions of Comparative Advantage. Cambridge:
+     Chicago: University of Chicago Press.                Cambridge University Press.
+  ———. 1979. “The Idea of ‘Advancement’ in              Hamermesh, Daniel. 2008. “A Review of David
+     Theories of Social Evolution and Develop-            Colander’s The Making of an Economist,
+     ment.” American Journal of Sociology 85:489–         Redux.” Journal of Economic Literature
+     515.                                                 46:407–411.
+  ———. 1985. “Economic Action and Social                Harrison, Glenn, and John List. 2004. “Field
+     Structure: The Problem of Embeddedness.”             Experiments.” Journal of Economic Literature
+     American Journal of Sociology 91:481–510.            42:1009–1055.
+  ———. 1990. “The Old and the New Eco-                  Hayek, Friedrich. 1948. Individualism and Eco-
+     nomic Sociology: A History and an Agenda.”           nomic Order. Chicago: University of Chicago
+     Pp. 89–112 in Beyond the Marketplace, edited         Press.
+                                                       Introduction to the Third Edition          xxxvii
+
+Hedström, Peter, and Richard Swedberg, eds.            Krippner, Greta, and Anthony Alvarez. 2007.
+   1998. Social Mechanisms. Cambridge: Cam-              “Embeddedness and the Intellectual Projects
+   bridge University Press.                              of Economic Sociology.” Annual Review of
+Heimer, Carol A. 1985. Reactive Risk and Ratio-          Sociology 33:219–240.
+   nal Action. Berkeley: University of California      Krippner, Greta, Mark Granovetter, Fred Block,
+   Press.                                                Nicole Biggart, Tom Beamish, Youtien
+Hirsch, Paul. 1986. “From Ambushes to                    Hsing, Gillian Hart, Giovanni Arrighi,
+   Golden Parachutes: Corporate Takeovers as             Margie Mendell, John Hall, Michael Bura-
+   an Instance of Cultural Framing and Institu-          woy, Steve Vogel, and Sean O’Riain. 2004.
+   tional Integration.” American Journal of Soci-        “Polanyi Symposium: A Conversation on
+   ology 91:800–837.                                     Embeddedness.” Socio-Economic Review
+Hirschman, Albert O. 1977. The Passions and              2:109–135.
+   the Interests: Political Arguments for Capitalism   La Porta, Rafael, et al. 1998. “Law and Finance.”
+   Before Its Triumph. Princeton, N.J.: Princeton        Journal of Political Economy 106:1113–1155.
+   University Press.                                   ———. 1999. “Corporate Ownership Around
+Hodgson, Geoffrey. 1993. Economics and Evolu-            the World.” Journal of Finance 54:471–517.
+   tion: Bringing Life Back into Economics. Cam-       ———. 2008. “The Economic Consequences
+   bridge: Polity Press.                                 of Legal Origins.” Journal of Economic Litera-
+Huber, Evelyn, and John Stephens. 2005. “Wel-            ture 46:285–322.
+   fare States and the Economy.” Pp. 552–574           Lebaron, Frédéric. 2000. La Croyance
+   in The Handbook of Economic Sociology, 2nd            Economique. Paris: Seuil.
+   ed., edited by N. Smelser and R. Swedberg.          Luhmann, Niklas. (1970) 1982. “The Econ-
+   New York and Princeton, N.J.: Russell Sage            omy as a Social System.” Pp. 190–225 in The
+   Foundation and Princeton University Press.            Differentiation of Society. New York: Colum-
+Jackson, Matthew O. 2008. Social and Eco-                bia University Press.
+   nomic Networks. Princeton, N.J.: Princeton          ———. 1988. Die Wirtschaft der Gesellschaft.
+   University Press.                                     Frankfurt am Main: Suhrkamp.
+Kanter, Rosabeth Moss. 1977. Men and Women             MacKenzie, Donald. 2006. An Engine, Not a
+   of the Corporation. New York: Basic Books.            Camera: How Financial Models Shape Mar-
+King, Larry, Eric Hanley, and Janós István Tóth.         kets. Cambridge, Mass.: MIT Press.
+   2002. “The State, International Agencies, and       MacKenzie, Donald, Fabien Muniesa, and
+   Property Transformation in Post-Communist             Lucia Siu, eds. 2007. Do Economists Make
+   Hungary.” American Journal of Sociology 108           Markets? On the Performativity of Economics.
+   (1):168–206.                                          Princeton, N.J.: Princeton University Press.
+Kirzner, Israel M. 1975. Competition and Entre-        Marshall, Alfred. 1891. Principles of Economics.
+   preneurship. Chicago: University of Chicago           London: Macmillan.
+   Press.                                              Marx, Karl. (1867) 1967. Capital: A Critique of
+———. 1976. The Economic Point of View.                   Political Economy. New York: International
+   Kansas City, Kan.: Sheed and Ward.                    Publishers.
+Knorr Cetina, Karin, and Urs Bruegger. 2002.           Mauss, Marcel. (1925) 1969. The Gift: Forms
+   “Global Microstructures: The Virtual Soci-            and Functions of Exchange in Archaic Societies.
+   eties of Financial Markets.” American Journal         London: Cohen & West.
+   of Sociology 107 (4):905–950.                       McGuire, Patrick. 1986. The Control of Power:
+Knudsen, Thorbjørn, and Richard Swedberg.                The Political Economy of Electrical Utility De-
+   2010. “Capitalist Entrepreneurship: Making            velopment in the United States, 1870–1930.
+   Proﬁt Through the Unmaking of Economic                PhD dissertation, Department of Sociology,
+   Orders.” Capitalism and Society 4 (2):1–26.           State University of New York at Stony Brook.
+Krippner, Greta. 2001. “The Elusive Market:            Ménard, Claude, and Mary Shirley, eds. 2008.
+   Embeddedness and the Paradigm of Economic             Handbook of New Institutional Economics.
+   Sociology.” Theory & Society 30: 775–810.             Berlin: Springer-Verlag.
+xxxviii   Introduction to the Third Edition
+  Merton, Robert C. 1995. “Financial Innovation        Misuses of Economic Reasoning in Sociol-
+   and the Management and Regulation of Fi-            ogy.” Annual Review of Sociology 12:233–253.
+   nancial Institutions.” Journal of Banking and     Okun, Arthur. 1981. Prices and Quantities.
+   Finance 19:461–481.                                 Washington, D.C.: Brookings Institution.
+  Mintz, Beth, and Michael Schwartz. 1985. The       Orlove, Benjamin. 1986. “Barter and Cash Sale
+   Power Structure of American Business.               on Lake Titicaca: A Test of Competing Ap-
+   Chicago: University of Chicago Press.               proaches.” Current Anthropology 27:85–106.
+  Mises, Ludwig von. 1949. Human Action: A           Padgett, John, and Christopher Ansell. 1993.
+   Treatise in Economics. New Haven, Conn.:            “Robust Action and the Rise of the Medici,
+   Yale University Press.                              1400–1434.” American Journal of Sociology
+  Mizruchi, Mark S., and Michael Schwartz, eds.        98:1259–1319.
+   1987. Intercorporate Relations in Business: The   Parsons, Talcott. 1947. “Introduction.” Pp. 1–86
+   Structural Analysis of Business. Cambridge:         in Max Weber, The Theory of Social and Eco-
+   Cambridge University Press.                         nomic Organization. New York: Oxford Uni-
+  Myerson, Roger. 2006. “Fundamental Theory            versity Press.
+   of Institutions: A Lecture in Honor of Leo        Parsons, Talcott, and Neil J. Smelser. 1956.
+   Hurwicz.” Delivered at the 2006 meeting of          Economy and Society. New York: Free Press.
+   the Econometric Society. Available at http://     Perrow, Charles. 1986. “Economic Theories of
+   home.uchicago.edu/~rmyerson/research/               Organization.” Pp. 219–257 in Complex
+   hurwints.pdf. Downloaded on May 13, 2010.           Organizations, 3rd ed. New York: Random
+  Nelson, Richard, and Sidney G. Winter. 1982.         House.
+   An Evolutionary Theory of Economic Change.        Persky, Joseph. 1995. “The Ethology of Homo
+   Cambridge, Mass.: Harvard University Press.         Economicus.” Journal of Economic Perspectives
+  Nohria, Nitin, and Robert Eccles. 1992. Net-         9 (2):221–231.
+   works and Organizations: Structure, Form, and     Piore, Michael, and Charles Sabel. 1984. The
+   Action. Boston: Harvard Business School Press.      Second Industrial Divide. New York: Basic
+  North, Douglass C. 1981. Structure and Change        Books.
+   in Economic History. New York: W. W. Nor-         Poggi, Gianfranco. 1993. Georg Simmel’s Philos-
+   ton & Company.                                      ophy of Money. Berkeley: University of Cali-
+  ———. 1989. “Final Remarks: Institutional             fornia Press.
+   Change and Economic History.” Journal of          Polanyi, Karl. 1944. The Great Transformation.
+   Institutional and Theoretical Economics             Boston: Beacon Press.
+   145:238–245.                                      Polanyi, Karl, et al. 1957. Trade and Market in
+  ———. 1990. Institutions, Institutional Change        the Early Empires. Glencoe, Ill.: Free Press.
+   and Economic Performance. Cambridge: Cam-         Pospisil, Leopold. 1963. Kapauku Papuan Econ-
+   bridge University Press.                            omy. New Haven, Conn.: Yale University
+  ———. 1993. “Institutions and Economic Per-           Publications in Anthropology No. 67.
+   formance.” Pp. 242–261 in Rationality, Insti-     Powell, Walter. 1985. “Hybrid Organizational
+   tutions and Economic Methodology, edited by         Arrangements: New Form or Transitional
+   Uskali Mäki, Bo Gustafsson, and Christian           Development.” California Management Re-
+   Knudsen. London: Routledge.                         view 30 (1):67–87.
+  ———. 2005. Understanding the Process of Eco-       Preda, Alex. 2009. Framing Finance: The Bound-
+   nomic Change. Princeton, N.J.: Princeton            aries of Markets and Modern Capitalism.
+   University Press.                                   Chicago: University of Chicago Press.
+  North, Douglass, and Robert Paul Thomas.           Rauch, James, and Alessandra Casella, eds.
+   1973. The Rise of the Western World: A New          2000. Networks and Markets. New York: Rus-
+   Economic History. Cambridge: Cambridge              sell Sage Foundation.
+   University Press.                                 Robbins, Lionel. (1932) 1984. An Essay on the
+  Oberschall, Anthony, and Eric M. Leifer. 1986.       Nature and Signiﬁcance of Economic Science.
+   “Eﬃciency and Social Institutions: Uses and         London: Macmillan.
+                                                   Introduction to the Third Edition           xxxix
+
+Roy, William G. 1990. “Functional and Histor-      ———. 2005. The Handbook of Economic Soci-
+  ical Logics in Explaining the Rise of the           ology, 2nd ed. New York and Princeton, N.J.:
+  American Industrial Corporation.” Compara-          Russell Sage Foundation and Princeton Uni-
+  tive Social Research 12:19–44.                      versity Press.
+———. 1997. Socializing Capital: The Rise of        Smith, Adam. (1776) 1976. An Inquiry into the
+  the Large Industrial Corporation in America.        Nature and Causes of the Wealth of Nations,
+  Princeton, N.J.: Princeton University Press.        edited by Edwin Canaan, with a preface by
+Sahlins, Marshall. 1974. Stone Age Economics.         George Stigler. Chicago: University of
+  London: Tavistock Publications.                     Chicago Press.
+Schotter, Andrew. 1981. The Economic Theory of     Smith, Charles. 1989. Auctions: The Social Con-
+  Social Institutions. Cambridge: Cambridge           struction of Value. New York: Free Press.
+  University Press.                                Stark, David. 1996. “Recombinant Property in
+Schumpeter, Joseph A. (1918) 1990. “The Cri-          East European Capitalism.” American Journal
+  sis of the Tax State.” Pp. 99–140 in Joseph A.      of Sociology 101 (4):993–1027.
+  Schumpeter, The Economics and Sociology of       Steiner, Philippe. Forthcoming. Durkheim and
+  Capitalism, edited by Richard Swedberg.             the Birth of Economic Sociology. Princeton,
+  Princeton, N.J.: Princeton University Press.        N.J.: Princeton University Press.
+———. (1919) 1990. “The Sociology of Impe-          Steiner, Philippe, and François Vatin, eds. 2009.
+  rialisms.” Pp. 141–219 in Joseph A. Schum-          Traité de sociologie économique. Paris: Presses
+  peter, The Economics and Sociology of               Universitaires de France.
+  Capitalism, edited by Richard Swedberg.          Stigler, George J. 1968. “Competition.” Pp.
+  Princeton, N.J.: Princeton University Press.        181–186 in vol. 3 of International Ency-
+———. 1934. The Theory of Economic Develop-            clopaedia of the Social Sciences. New York:
+  ment. Cambridge, Mass.: Harvard University          Macmillan.
+  Press.                                           Stinchcombe, Arthur. 1975. “Merton’s Theory
+———. (1942) 1975. Capitalism, Socialism and           of Social Structure.” Pp. 11–33 in The Idea of
+  Democracy. New York: Harper & Row.                  Social Structure, ed. L. A. Coser. New York:
+———. 1954. History of Economic Analysis.              Harcourt Brace Jovanovich.
+  London: George Allen & Unwin.                    ———. 1983. Economic Sociology. New York:
+Schutz, Alfred. 1971. Collected Papers, I: The        Academic Press.
+  Problem of Social Reality. The Hague: Marti-     ———. 1985. “Contracts as Hierarchical Doc-
+  nus Nijhoff.                                        uments.” Pp. 121–171 in Arthur Stinch-
+———. 1996. Collected Papers, IV. Dordrecht:           combe and Carol Heimer, Organization
+  Kluwer Academic Publishers.                         Theory and Project Management. Oslo: Nor-
+Shiller, Robert. 2000. Irrational Exuberance.         wegian University Press.
+  Princeton, N.J.: Princeton University Press.     ———. 1990. “Interview.” Pp. 285–302 in
+Shubik, Martin. 1982. Game Theory in the So-          Richard Swedberg, Economics and Sociology.
+  cial Sciences: Concepts and Solutions. Cam-         Princeton, N.J.: Princeton University Press.
+  bridge, Mass.: MIT Press.                        Sutton, Francis X., et al. 1956. The American
+Simmel, Georg. (1907) 1990. The Philosophy of         Business Creed. Cambridge, Mass.: Harvard
+  Money, 2nd enlarged ed. London: Routledge           University Press.
+  and Kegan Paul.                                  Swedberg, Richard. 1987. “Economic Sociol-
+———. (1908) 1955. “On Competition.”                   ogy: Past and Present.” Current Sociology 35
+  Pp. 58–85 in Conﬂict and the Web of Group-          (1):1–221.
+  Aﬃliations. New York: Free Press.                ———. 1990a. Economics and Sociology:
+Smelser, Neil, and Richard Swedberg, eds.             On Redeﬁning Their Boundaries. Conversations
+  1994. The Handbook of Economic Sociology,           with Economists and Sociologists. Princeton,
+  1st ed. New York and Princeton, N.J.: Russell       N.J.: Princeton University Press.
+  Sage Foundation and Princeton University         ———. 1990b. “Socio-Economics and the
+  Press.                                              ‘New Battle of the Methods’: Towards A
+xl         Introduction to the Third Edition
+       Paradigm Shift?” Journal of Behavioral Eco-         tions.” Pp. 81–386 in The Agrarian Sociology
+       nomics 19:141–154.                                  of Ancient Civilizations. London: Verso.
+     ———. 1997. “New Economic Sociology:                 ———. (1920) 1951. The Religion of China.
+       What Has Been Accomplished? What Is                 New York: Free Press.
+       Ahead?” Acta Sociologica 40:161–182.              ———. 1920–1921. Gesammelte Aufsätze zur
+     ———. 1998. Max Weber and the Idea of Eco-             Religionssoziologie. 3 vols. Tübingen: J. C. B.
+       nomic Sociology. Princeton, N.J.: Princeton         Mohr. [Collected Essays in the Sociology of Reli-
+       University Press.                                   gion, no full translation available]
+     ———. 2000 ed. Entrepreneurship: The Social          ———. (1921) 1952. Ancient Judaism. New
+       Science View. Oxford: Oxford University             York: Free Press.
+       Press.                                            ———. (1921) 1958. The Religion of India.
+     ———. 2003. Principles of Economic Sociology.          New York: Free Press.
+       Princeton, N.J.: Princeton University Press.      ———. (1922) 1978. Economy and Society: An
+     ———. 2004. “What Has Been Accomplished                Outline of Interpretive Sociology. Berkeley:
+       in New Economic Sociology and Where Is It           University of California Press.
+       Heading?” Archives Européennes de Sociologie      ———. (1923) 1981. General Economic His-
+       45 (3):317–330.                                     tory. New York: Transaction Books.
+     ———. 2006. “Verstehende Wirtschaftssoziolo-         ———. 1949. The Methodology of the Social
+       gie? On the Relationship Between Max                Sciences. New York: Free Press.
+       Weber’s ‘Basic Sociological Terms’ and His        ———. 1999. Essays in Economic Sociology, ed-
+       Economic Sociology.” Max Weber Studies,             ited by Richard Swedberg. Princeton, N.J.:
+       Vol. 6, Beiheft 1:121–134.                          Princeton University Press.
+     Thaler, Richard. 1991. Quasi Rational Econom-       ———. 2006. “Max Weber’s ‘Conceptual Pref-
+       ics. New York: Russell Sage Foundation.             ace’ to General Economic History: Introduc-
+     Trigilia, Carlo. 2002. Economic Sociology: State,     tion and Translation [by Keith Tribe].” Max
+       Market and Society in Modern Capitalism.            Weber Studies Beiheft 1:11–38.
+       London: Blackwell.                                White, Harrison. 1981. “Where Do Markets
+     Waldrop, Mitchell. 1992. Complexity: The              Come From?” American Journal of Sociology
+       Emerging Science at the Edge of Order and           87 (November):517–547.
+       Chaos. New York: Simon & Schuster.                ———. 1992. Identity and Control: A Struc-
+     Wallerstein, Immanuel. 1974–1989. The Modern          tural Theory of Social Action. Princeton, N.J.:
+       World-System, I–III. New York: Academic             Princeton University Press.
+       Press.                                            ———. 2002. Markets from Networks: Socio-
+     Weber, Max. (1894–1896) 2000. “Stock and              economic Models of Production. Princeton,
+       Commodity Exchanges.” Theory and Society            N.J.: Princeton University Press.
+       29:305–371.                                       Williamson, Oliver E. 1975. Markets and Hier-
+     ———. (1889) 2003. The History of Commer-              archies. New York: Free Press
+       cial Partnerships in the Middle Ages. Lanham,     ———. 1985. The Economic Institutions of
+       Md.: Rowman & Littleﬁeld.                           Capitalism. New York: Free Press.
+     ———. (1908–1909) 1988. “Zur Psy-                    Yakubovich, Valery, Mark Granovetter, and
+       chophysik der industriellen Arbeit.” Pp. 61–        Patrick McGuire. 2005. “Electric Charges:
+       255 in Gesammelte Aufsätze zur Soziologie und       The Social Construction of Rate Systems.”
+       Sozialpolitik. Tübingen: J. C. B. Mohr.             Theory and Society 34 (5–6):579–612.
+     ———. (1909) 1976a. “Economic Theory and             Zelizer, Viviana A. 1983. Morals and Markets:
+       Ancient Society.” Pp. 37–79 in The Agrarian         The Development of Life Insurance in the United
+       Sociology of Ancient Civilizations. London:         States. New Brunswick: Transaction Press.
+       Verso.                                            ———. 1985. Pricing the Priceless Child: The
+     ———. (1909) 1976b. “The Agrarian History              Changing Social Value of Children. New York:
+       of the Major Centres of Ancient Civiliza-           Basic Books.
+                                               Introduction to the Third Edition             xli
+
+———. 1988. “Beyond the Polemics of the         ———. 2010. Economic Lives: How Culture
+ Market: Establishing a Theoretical and Em-      Shapes the Economy. Princeton, N.J.: Prince-
+ pirical Agenda.” Sociological Forum 3:614–      ton University Press.
+ 634.                                          Zukin, Sharon, and Paul DiMaggio. 1990. “In-
+———. 1994. The Social Meaning of Money.          troduction.” Pp. 1–36 in Structures of Capital,
+ New York: Basic Books.                          edited by Zukin and DiMaggio. Cambridge:
+———. 2005. The Purchase of Intimacy. Prince-     Cambridge University Press.
+ ton, N.J.: Princeton University Press.
